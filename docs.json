@@ -43,7 +43,9 @@
                       "preview",
                       "code-editor",
                       "settings",
-                      "find-a-project"
+                      "find-a-project",
+                      "edit-content",
+                      "form-messages"
                     ]
                   },
                   "templates",
@@ -73,7 +75,8 @@
                 "icon": "globe",
                 "pages": [
                   "publish",
-                  "custom-domains"
+                  "custom-domains",
+                  "free-domain"
                 ]
               },
               {
@@ -91,7 +94,8 @@
                 "icon": "life-ring",
                 "pages": [
                   "help/prompting-tips",
-                  "help/support-tickets"
+                  "help/support-tickets",
+                  "help/help-center"
                 ]
               }
             ]

@@ -1,58 +1,66 @@
 ---
 title: "Credits and usage"
-description: "Understand how Webza build credits work, monitor your balance, and learn when credits are spent or refunded."
+description: "Understand how Webza credits work, check your balance, buy credit packs with bonus credits, and see when credits are spent or not charged."
 ---
 
-Build credits power every AI generation in Webza. Each plan includes a set allowance, and you can buy extra packs if you run out mid-month.
+Credits power every AI build in Webza. Each plan includes a credit allowance, and you can top up with a one-time credit pack whenever you need more. Editing texts, prices, and photos in the [Content tab](/edit-content) does not use any credits.
 
 ## How credits work
 
-Credits are consumed based on AI token usage. Every generation, edit, and build call costs a small amount of tokens, which are deducted from your balance in real time.
+Credits are based on AI token usage: **1 credit = 1 token** (input and output combined). Every build and AI edit uses some credits, which are deducted from your balance as the AI works.
 
-Your plan determines your monthly allowance:
-
-| Plan | Monthly allowance | Billing |
+| Plan | Credits | Price |
 | --- | --- | --- |
-| Free | 2,000,000 credits (one-time) | No subscription |
-| Plus | 7,000,000 credits per month | \$19.99/month |
-| Premium | 20,000,000 credits per month | \$49.99/month |
+| Free | 2,000,000 credits (one-time) | Free |
+| Plus | 7,000,000 credits per month | \$19.99/month or \$199.90/year |
+| Premium | 20,000,000 credits per month | \$49.99/month or \$499.90/year |
 
-{/* TODO: confirm whether unused monthly credits roll over to the next month. */}
+Yearly billing gives you two months free. See [Subscription plans](/subscription-plans) to compare everything else each plan includes.
 
 ## Check your balance
 
-Your remaining credits appear in the top bar of the dashboard, for example **20,000,000 / 20,000,000 credits**.
+Your remaining credits appear in the top bar of the dashboard. Select it to see your plan credits, how much you used, and when they renew.
 
-The chat header also shows a credit indicator:
+For the full picture, open **Credits & Usage** in the sidebar. It shows:
 
-- **Default color** when more than 20% of your balance remains.
-- **Yellow** when your balance is between 5% and 20%. A **Buy credits** link appears so you can top up quickly.
-- **Red** when your balance is 5% or less.
-- **"Using your API key"** when you are building on your own key instead of Webza credits.
+- **Credits left**, with your monthly allowance and how many days until it renews.
+- An estimate of how many more edits your balance covers.
+- Your remaining **AI images** for this month.
+- **Usage History**: every build and AI action with its project, date, and credits used. Switch between **Current Month** and **All Time**, and between **Plan Usage** and **Your API Key Usage**.
+
+The chat in the editor also shows how much of your balance is left.
 
 ## Buy extra credits
 
-If you run out of credits before your next billing cycle, open **Billing** → **Usage** and click **Buy Credits**. You can purchase a one-off credit pack with the same payment method you use for your subscription. The credits are added to your balance as soon as payment completes.
+Ran out before your plan renews? Open **Credits & Usage** and pick a pack under **Add credits**:
 
-Credit packs do not renew automatically, and they do not change your plan's monthly allowance. Pack sizes and prices may vary by plan.
+| Pack | Bonus | Price |
+| --- | --- | --- |
+| 1 million credits | — | \$4.99 |
+| 5.5 million credits | +500,000 bonus | \$19.99 |
+| 17.5 million credits | +2.5 million bonus | \$49.99 |
 
-{/* TODO: confirm exact pack sizes and prices for Webza plans. */}
+Credits are added to your balance as soon as payment is confirmed. Credit packs are one-time purchases: they do not renew and do not change your plan's monthly allowance.
+
+<Tip>
+  If you buy credit packs every month, a higher plan is usually better value. See [Change or cancel your subscription](/change-or-cancel-your-subscription).
+</Tip>
 
 ## Use your own API key
 
-Plus and Premium plans let you add your own AI provider API key. When you build with your own key, usage is still measured in Webza but it is not deducted from your plan credits. You are billed directly by your provider.
+Plus and Premium let you add your own AI provider API key. When you build with your own key, usage is still measured in Webza but not deducted from your plan credits, and you are billed directly by your provider. It shows separately under **Your API Key Usage**.
 
-To set this up, go to [Settings](/settings) → **AI Settings** and paste your API key.
+To set this up, go to [Settings](/settings) → **AI Settings** and add your API key.
 
 ## When credits are spent
 
-Credits are consumed during:
+Credits are used by:
 
+- AI builds and chat requests that change your site
 - Design re-themes
-- **Save All** actions from the inspector
-- Any AI build or generation run
+- **Save All** in the inspector
 
-Credits are **not** consumed while you are asking questions or waiting for the AI to respond. Only the actual build execution costs credits.
+Answering the AI's clarifying questions while it waits does not use credits. Editing content in the **Content** tab never uses credits.
 
 A few things affect how many credits a run uses:
 
@@ -69,36 +77,22 @@ Before each request, the AI checks how many credits you have left and keeps its 
 
 Failed runs use the credits they spent, but runs that fail because of a platform issue are not charged. If the AI keeps sending invalid requests and the run fails because of it, that run is also not charged, within the daily free-fix limit. Runs you stop, or runs that stop because you ran out of credits, are charged for what they used.
 
-When a run is not charged, it appears on **Billing** → **Usage** as **Not charged** with a short reason. These uncharged runs do not count toward your credits used.
+Uncharged runs appear in **Usage History** as **Not charged** and do not count toward your credits used.
 
-If a run fails, you can click **Fix for free** to retry once within 24 hours at no cost. There is a daily limit on free retries (default is 5 per 24 hours).
-
-{/* TODO: confirm Webza's exact daily limit for Fix for free retries. */}
-
-## Usage stats
-
-Open **Billing** → **Usage** to see a full breakdown of your credit consumption:
-
-- Usage by project
-- Usage by AI model
-- Uncharged runs and reasons
-
-This helps you identify which projects or models use the most credits.
+If a run fails, select **Fix for free** in the chat to retry once within 24 hours at no cost. You can use up to 5 free fixes per 24 hours.
 
 ## AI images
 
-Your plan may include a monthly allowance of AI-generated images. The current limit is shown on the **Current Plan** card inside the **Usage** page.
-
-{/* TODO: confirm AI image allowances for each Webza plan. */}
+Every plan includes a monthly allowance of AI-generated images: **20** on Free, **50** on Plus, and **200** on Premium. Your remaining images are shown on the **Credits & Usage** page. When you run out, the AI uses stock photos until the next month.
 
 ## Related pages
 
 <CardGroup cols={2}>
   <Card title="Invoices and billing" icon="receipt" href="/invoices-and-billing">
-    View payments, invoices, and transaction history.
+    View your subscription and download invoices.
   </Card>
 
-  <Card title="Project chat" icon="message" href="/project-chat">
-    Learn how builds and retries work in the chat.
+  <Card title="Subscription plans" icon="layer-group" href="/subscription-plans">
+    Compare Free, Plus, and Premium.
   </Card>
 </CardGroup>
