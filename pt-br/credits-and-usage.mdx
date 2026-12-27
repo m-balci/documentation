@@ -1,104 +1,102 @@
 ---
 title: "Créditos e uso"
-description: "Entenda como funcionam os créditos de build do Webza, monitore seu saldo e saiba quando os créditos são gastos ou reembolsados."
+description: "Entenda como funcionam os créditos do Webza, confira seu saldo, compre pacotes com créditos bônus e veja quando os créditos são gastos ou não cobrados."
 ---
 
-Os créditos de build alimentam cada geração de IA no Webza. Cada plano inclui uma cota definida, e você pode comprar pacotes extras se ficar sem créditos no meio do mês.
+Os créditos movem cada geração com IA no Webza. Cada plano inclui uma cota de créditos, e você pode recarregar com um pacote avulso quando precisar de mais. Editar textos, preços e fotos na [aba Conteúdo](/pt-br/edit-content) não usa créditos.
 
-## Como funcionam os créditos
+## Como os créditos funcionam
 
-Os créditos são consumidos com base no uso de tokens de IA. Cada geração, edição e chamada de build custa uma pequena quantidade de tokens, que são deduzidos do seu saldo em tempo real.
+Os créditos se baseiam no uso de tokens de IA: **1 crédito = 1 token** (entrada e saída somadas). Cada geração e edição com IA usa créditos, descontados do seu saldo enquanto a IA trabalha.
 
-Seu plano determina sua cota mensal:
-
-| Plano | Cota mensal | Cobrança |
+| Plano | Créditos | Preço |
 | --- | --- | --- |
-| Free | 2.000.000 de créditos (única vez) | Sem assinatura |
-| Plus | 7.000.000 de créditos por mês | \$19,99/mês |
-| Premium | 20.000.000 de créditos por mês | \$49,99/mês |
+| Free | 2.000.000 créditos (uma única vez) | Grátis |
+| Plus | 7.000.000 créditos por mês | \$19.99/mês ou \$199.90/ano |
+| Premium | 20.000.000 créditos por mês | \$49.99/mês ou \$499.90/ano |
 
-{/* TODO: confirm whether unused monthly credits roll over to the next month. */}
+A cobrança anual dá dois meses grátis. Veja [Planos de assinatura](/pt-br/subscription-plans) para comparar tudo o que cada plano inclui.
 
-## Verificar seu saldo
+## Confira seu saldo
 
-Seus créditos restantes aparecem na barra superior do dashboard, por exemplo **20.000.000 / 20.000.000 créditos**.
+Seus créditos restantes aparecem na barra superior do painel. Selecione para ver os créditos do plano, quanto você usou e quando renovam.
 
-O cabeçalho do chat também mostra um indicador de créditos:
+<Frame>
+  <img src="/images/docs/credits.webp" alt="A página Uso com seu saldo de créditos e os pacotes" />
+</Frame>
 
-- **Cor padrão** quando mais de 20% do saldo permanece.
-- **Amarelo** quando o saldo está entre 5% e 20%. Um link **Comprar créditos** aparece para que você possa recarregar rapidamente.
-- **Vermelho** quando o saldo é de 5% ou menos.
-- **"Usando sua chave de API"** quando você está construindo com sua própria chave em vez dos créditos do Webza.
+Para ver tudo, abra **Créditos e uso** na barra lateral. Ela mostra:
 
-## Comprar créditos extras
+- **Créditos restantes**, com sua cota mensal e quantos dias faltam para renovar.
+- Uma estimativa de quantas edições seu saldo ainda cobre.
+- Suas **imagens com IA** restantes neste mês.
+- **Histórico de uso**: cada geração e ação de IA com projeto, data e créditos usados. Alterne entre **Mês atual** e **Todo o período**, e entre **Uso do plano** e **Uso da sua chave de API**.
 
-Se você ficar sem créditos antes do próximo ciclo de cobrança, abra **Faturamento** → **Uso** e clique em **Comprar créditos**. Você pode comprar um pacote de créditos avulso com o mesmo método de pagamento que usa para sua assinatura. Os créditos são adicionados ao seu saldo assim que o pagamento é concluído.
+O chat do editor também mostra quanto do seu saldo resta.
 
-Os pacotes de créditos não renovam automaticamente e não alteram a cota mensal do seu plano. Os tamanhos e preços dos pacotes podem variar por plano.
+## Compre créditos extras
 
-{/* TODO: confirm exact pack sizes and prices for Webza plans. */}
+Os créditos acabaram antes da renovação? Abra **Créditos e uso** e escolha um pacote em **Adicionar créditos**:
 
-## Usar sua própria chave de API
+| Pacote | Bônus | Preço |
+| --- | --- | --- |
+| 1 milhão de créditos | — | \$4.99 |
+| 5,5 milhões de créditos | +500.000 de bônus | \$19.99 |
+| 17,5 milhões de créditos | +2,5 milhões de bônus | \$49.99 |
 
-Os planos Plus e Premium permitem adicionar sua própria chave de API do provedor de IA. Quando você constrói com sua própria chave, o uso ainda é medido no Webza, mas não é deduzido dos créditos do seu plano. Você é cobrado diretamente pelo seu provedor.
+Os créditos entram no saldo assim que o pagamento é confirmado. Pacotes são compras avulsas: não renovam e não alteram a cota mensal do seu plano.
 
-Para configurar isso, vá para [Configurações](/pt-br/settings) → **Configurações de IA** e cole sua chave de API.
+<Tip>
+  Se você compra pacotes todo mês, um plano maior costuma valer mais a pena. Veja [Alterar ou cancelar sua assinatura](/pt-br/change-or-cancel-your-subscription).
+</Tip>
+
+## Use sua própria chave de API
+
+Plus e Premium permitem adicionar a chave de API do seu próprio provedor de IA. Quando você gera com sua chave, o uso continua sendo medido no Webza, mas não é descontado dos créditos do plano, e seu provedor cobra diretamente. Ele aparece separado em **Uso da sua chave de API**.
+
+Para configurar, vá em [Configurações](/pt-br/settings) → **Configurações de IA** e adicione sua chave de API.
 
 ## Quando os créditos são gastos
 
-Os créditos são consumidos durante:
+Usam créditos:
 
-- Retemas de design
-- Ações **Salvar tudo** do inspetor
-- Qualquer build ou geração de IA
+- Gerações com IA e pedidos no chat que alteram seu site
+- Troca de tema de design
+- **Salvar tudo** no inspetor
 
-Os créditos **não** são consumidos enquanto você faz perguntas ou aguarda a resposta da IA. Apenas a execução real do build custa créditos.
+Responder às perguntas de esclarecimento da IA enquanto ela espera não usa créditos. Editar conteúdo na aba **Conteúdo** nunca usa créditos.
 
-Alguns fatores afetam quantos créditos uma execução consome:
+Alguns fatores afetam quantos créditos uma execução usa:
 
-- **Effort**: configurações de [effort](/pt-br/editor#effort) mais altas podem usar mais créditos.
-- **Execuções interrompidas**: se você parar uma execução, ela usa os créditos que gastou até aquele ponto.
-- **Projetos compartilhados**: a pessoa que envia uma mensagem paga por ela com seu próprio plano, créditos e cota de imagens de IA.
-- **Entrada em cache**: entrada que o provedor de IA mantém em cache é contada pelo preço real, mais baixo, daquele provedor.
+- **Esforço**: configurações de [esforço](/pt-br/editor) mais altas podem usar mais créditos.
+- **Execuções interrompidas**: se você interromper uma execução, ela usa os créditos gastos até aquele momento.
+- **Projetos compartilhados**: quem envia a mensagem paga com o próprio plano, créditos e cota de imagens com IA.
+- **Entrada em cache**: entradas que o provedor de IA mantém em cache são contadas pelo preço real, mais baixo, desse provedor.
 
-## Quase sem créditos
+## Quando os créditos estão acabando
 
-Antes de cada solicitação, a IA verifica quantos créditos você tem e mantém sua resposta dentro desse limite. Se você ficar sem créditos no meio de uma construção, a IA termina a etapa que já pagou, e o chat mostra um aviso de limite de créditos.
+Antes de cada pedido, a IA verifica quantos créditos restam e mantém a resposta dentro desse limite. Se os créditos acabarem no meio da geração, a IA conclui a etapa já paga e o chat mostra um aviso de limite de créditos.
 
-## Corrigir grátis
+## Correção grátis
 
-Execuções que falham usam os créditos que gastaram, mas execuções que falham por um problema na plataforma não são cobradas. Se a IA continuar enviando solicitações inválidas e a execução falhar por isso, aquela execução também não é cobrada, dentro do limite diário de correção gratuita. Execuções que você interrompe, ou que param porque você ficou sem créditos, são cobradas pelo que usaram.
+Execuções com falha usam os créditos gastos, mas as que falham por um problema da plataforma não são cobradas. Se a IA envia pedidos inválidos repetidamente e a execução falha por isso, ela também não é cobrada, dentro do limite diário de correções grátis. Execuções que você interrompe, ou que param porque os créditos acabaram, são cobradas pelo que usaram.
 
-Quando uma execução não é cobrada, ela aparece em **Faturamento** → **Uso** como **Não cobrado** com um breve motivo. Essas execuções não cobradas não contam para os créditos usados.
+Execuções não cobradas aparecem no **Histórico de uso** como **Não cobrado** e não contam nos créditos usados.
 
-Se uma execução falhar, você pode clicar em **Corrigir grátis** para tentar novamente uma vez em 24 horas sem custo. Há um limite diário de tentativas gratuitas (o padrão é 5 a cada 24 horas).
+Se uma execução falhar, selecione **Corrigir grátis** no chat para tentar de novo uma vez sem custo em até 24 horas. Você pode usar até 5 correções grátis a cada 24 horas.
 
-{/* TODO: confirm Webza's exact daily limit for Corrigir grátis retries. */}
+## Imagens com IA
 
-## Estatísticas de uso
-
-Abra **Faturamento** → **Uso** para ver um detalhamento completo do consumo de créditos:
-
-- Uso por projeto
-- Uso por modelo de IA
-- Execuções não cobradas e motivos
-
-Isso ajuda a identificar quais projetos ou modelos usam mais créditos.
-
-## Imagens de IA
-
-Seu plano pode incluir uma cota mensal de imagens geradas por IA. O limite atual é mostrado no cartão **Plano atual** dentro da página **Uso**.
-
-{/* TODO: confirm AI image allowances for each Webza plan. */}
+Cada plano inclui uma cota mensal de imagens geradas por IA: **20** no Free, **50** no Plus e **200** no Premium. As imagens restantes aparecem na página **Créditos e uso**. Quando acabam, a IA usa fotos de banco de imagens até o mês seguinte.
 
 ## Páginas relacionadas
 
 <CardGroup cols={2}>
   <Card title="Faturas e cobrança" icon="receipt" href="/pt-br/invoices-and-billing">
-    Veja pagamentos, faturas e histórico de transações.
+    Veja sua assinatura e baixe faturas.
   </Card>
 
-  <Card title="Chat do projeto" icon="message" href="/pt-br/project-chat">
-    Saiba como builds e tentativas funcionam no chat.
+  <Card title="Planos de assinatura" icon="layer-group" href="/pt-br/subscription-plans">
+    Compare Free, Plus e Premium.
   </Card>
 </CardGroup>

@@ -1,104 +1,102 @@
 ---
 title: "Krediler ve kullanım"
-description: "Kredilerin nasıl çalıştığını anlayın, bakiyenizi izleyin ve kredilerin ne zaman harcandığını veya iade edildiğini öğrenin."
+description: "Webza kredilerinin nasıl çalıştığını öğrenin, bakiyenizi kontrol edin, bonuslu kredi paketleri alın ve kredilerin ne zaman harcandığını veya harcanmadığını görün."
 ---
 
-Webza'daki her AI üretimi derleme kredisi kullanır. Her plan belirli miktarda kredi içerir; ay bitmeden krediniz tükenirse ek paket satın alabilirsiniz.
+Webza'daki her AI oluşturma işlemi kredilerle çalışır. Her plan bir kredi hakkı içerir ve daha fazlasına ihtiyaç duyduğunuzda tek seferlik bir kredi paketiyle bakiyenizi artırabilirsiniz. [İçerik sekmesinde](/tr/edit-content) metinleri, fiyatları ve fotoğrafları düzenlemek hiç kredi kullanmaz.
 
 ## Krediler nasıl çalışır
 
-Krediler, AI token kullanımına göre harcanır. Her üretim, düzenleme ve derleme isteği bir miktar token kullanır ve bu tutar bakiyenizden anında düşülür.
+Krediler AI token kullanımına dayanır: **1 kredi = 1 token** (giriş ve çıkış toplamı). Her oluşturma ve AI düzenlemesi bir miktar kredi kullanır; krediler AI çalışırken bakiyenizden düşülür.
 
-Aylık kredi miktarınızı planınız belirler:
-
-| Plan | Aylık kredi | Ödeme |
+| Plan | Krediler | Fiyat |
 | --- | --- | --- |
-| Free | 2.000.000 kredi (tek seferlik) | Abonelik yok |
-| Plus | Ayda 7.000.000 kredi | \$19.99/ay |
-| Premium | Ayda 20.000.000 kredi | \$49.99/ay |
+| Free | 2.000.000 kredi (tek seferlik) | Ücretsiz |
+| Plus | Ayda 7.000.000 kredi | \$19.99/ay veya \$199.90/yıl |
+| Premium | Ayda 20.000.000 kredi | \$49.99/ay veya \$499.90/yıl |
 
-{/* TODO: confirm whether unused monthly credits roll over to the next month. */}
+Yıllık ödemede iki ay ücretsizdir. Her planın içerdiği diğer her şeyi karşılaştırmak için [Abonelik planları](/tr/subscription-plans) sayfasına bakın.
 
-## Bakiyenizi kontrol etme
+## Bakiyenizi kontrol edin
 
-Kalan kredileriniz kontrol panelinin üst çubuğunda görünür, örneğin **20.000.000 / 20.000.000 kredi**.
+Kalan kredileriniz panelin üst çubuğunda görünür. Plan kredilerinizi, ne kadar kullandığınızı ve ne zaman yenileneceğini görmek için üzerine tıklayın.
 
-Sohbet başlığında ayrıca bir kredi göstergesi bulunur:
+<Frame>
+  <img src="/images/docs/credits.webp" alt="Kredi bakiyeniz ve kredi paketleriyle Kullanım sayfası" />
+</Frame>
 
-- **Varsayılan renk**: Kredilerinizin yüzde 20'sinden fazlası kaldı.
-- **Sarı**: Kredilerinizin yüzde 5 ile 20'si arası kaldı. Hızlıca ek kredi alabilmeniz için bir **Kredi satın al** bağlantısı belirir.
-- **Kırmızı**: Kredilerinizin yüzde 5'i veya daha azı kaldı.
-- **"API anahtarınız kullanılıyor"**: Kendi API anahtarınızla derleme yapıyorsunuz; Webza kredileri yerine kendi anahtarınız kullanılır.
+Tüm ayrıntılar için kenar çubuğunda **Krediler ve Kullanım**'ı açın. Burada şunları görürsünüz:
 
-## Ek kredi satın alma
+- Aylık hakkınız ve yenilenmeye kalan gün sayısıyla birlikte **Kalan kredi**.
+- Bakiyenizin yaklaşık kaç düzenlemeye daha yeteceği.
+- Bu ay kalan **AI görselleriniz**.
+- **Kullanım Geçmişi**: proje, tarih ve kullanılan krediyle birlikte her oluşturma ve AI işlemi. **Bu Ay** ile **Tüm Zamanlar** ve **Plan Kullanımı** ile **API Anahtarı Kullanımınız** arasında geçiş yapın.
 
-Bir sonraki fatura döneminden önce krediniz biterse **Faturalandırma** > **Kullanım** sayfasını açın ve **Kredi satın al** düğmesini tıklayın. Aboneliğinizde kullandığınız ödeme yöntemiyle tek seferlik bir kredi paketi satın alabilirsiniz. Ödeme tamamlandığında krediler bakiyenize anında eklenir.
+Editördeki sohbet de bakiyenizin ne kadarının kaldığını gösterir.
 
-Kredi paketleri otomatik yenilenmez ve planınızın aylık kredi miktarını değiştirmez. Paket boyutları ve fiyatları plana göre farklılık gösterebilir.
+## Ek kredi alın
 
-{/* TODO: confirm exact pack sizes and prices for Webza plans. */}
+Planınız yenilenmeden krediniz mi bitti? **Krediler ve Kullanım**'ı açın ve **Kredi ekle** altından bir paket seçin:
 
-## Kendi API anahtarınızı kullanma
+| Paket | Bonus | Fiyat |
+| --- | --- | --- |
+| 1 milyon kredi | — | \$4.99 |
+| 5,5 milyon kredi | +500.000 bonus | \$19.99 |
+| 17,5 milyon kredi | +2,5 milyon bonus | \$49.99 |
 
-Plus ve Premium planlarda kendi AI sağlayıcınızın API anahtarını ekleyebilirsiniz. "API anahtarınız kullanılıyor" mesajını gördüğünüzde kendi anahtarınızla derleme yapıyorsunuz demektir. Bu durumda Webza kredileri yerine kendi API anahtarınızın kotası kullanılır ve faturayı doğrudan sağlayıcınız keser.
+Krediler ödeme onaylanır onaylanmaz bakiyenize eklenir. Kredi paketleri tek seferlik alımlardır: yenilenmez ve planınızın aylık hakkını değiştirmez.
 
-Bunu ayarlamak için [Ayarlar](/tr/settings) > **AI ayarları** yoluna gidin ve API anahtarınızı yapıştırın.
+<Tip>
+  Her ay kredi paketi alıyorsanız daha yüksek bir plan genellikle daha avantajlıdır. Bkz. [Aboneliğinizi değiştirin veya iptal edin](/tr/change-or-cancel-your-subscription).
+</Tip>
+
+## Kendi API anahtarınızı kullanın
+
+Plus ve Premium, kendi AI sağlayıcı API anahtarınızı eklemenize izin verir. Kendi anahtarınızla oluşturduğunuzda kullanım Webza'da yine ölçülür ama plan kredilerinizden düşülmez; ücreti doğrudan sağlayıcınız alır. Bu kullanım **API Anahtarı Kullanımınız** altında ayrı gösterilir.
+
+Bunu ayarlamak için [Ayarlar](/tr/settings) → **AI Ayarları**'na gidin ve API anahtarınızı ekleyin.
 
 ## Krediler ne zaman harcanır
 
-Krediler şu durumlarda harcanır:
+Kredi kullanan işlemler:
 
-- Tasarım modunda yeni tema uygulama
-- İnceleme aracında **Tümünü kaydet**
-- Her AI derleme veya üretim çalışması
+- Sitenizi değiştiren AI oluşturmaları ve sohbet istekleri
+- Tasarım temasını yeniden uygulama
+- Inspector'da **Tümünü Kaydet**
 
-AI size soru sorup yanıtınızı beklerken kredi harcanmaz. Yalnızca asıl derleme işlemi kredi harcar.
+AI beklerken onun netleştirme sorularını yanıtlamak kredi kullanmaz. **İçerik** sekmesinde içerik düzenlemek hiçbir zaman kredi kullanmaz.
 
-Bir çalışmanın ne kadar kredi kullanacağını birkaç etken belirler:
+Bir çalışmanın ne kadar kredi kullanacağını etkileyen birkaç şey:
 
-- **Effort**: Daha yüksek [effort](/tr/editor#effort) ayarları daha fazla kredi kullanabilir.
-- **Durdurulan çalışmalar**: Bir çalışmayı durdurursanız, o ana kadar harcanan kredi bakiyenizden düşülür.
-- **Paylaşılan projeler**: Mesajı gönderen kişi, ücreti kendi planı, kredileri ve AI görsel kotasıyla öder.
-- **Önbelleğe alınan girdi**: AI sağlayıcısının önbelleğe aldığı girdi, o sağlayıcının gerçek ve daha düşük fiyatıyla hesaplanır.
+- **Efor**: yüksek [efor](/tr/editor) ayarları daha fazla kredi kullanabilir.
+- **Durdurulan çalışmalar**: bir çalışmayı durdurursanız o ana kadar harcadığı krediyi kullanır.
+- **Paylaşılan projeler**: mesajı gönderen kişi, ücreti kendi planından, kredilerinden ve AI görsel hakkından öder.
+- **Önbelleğe alınmış giriş**: AI sağlayıcısının önbelleğe aldığı giriş, o sağlayıcının gerçek ve daha düşük fiyatıyla hesaplanır.
 
-## Krediler azaldığında
+## Krediniz azaldığında
 
-AI her istekten önce kalan kredinizi kontrol eder ve yanıtını bu miktarın içinde tutar. Derleme sırasında krediniz biterse AI, ücretini zaten ödediği adımı tamamlar ve sohbette bir kredi sınırı uyarısı görünür.
+Her istekten önce AI kalan kredinizi kontrol eder ve yanıtını bu miktarın içinde tutar. Oluşturma sırasında krediniz biterse AI ödemesi yapılmış adımı tamamlar ve sohbette bir kredi sınırı uyarısı görünür.
 
 ## Ücretsiz düzeltme
 
-Başarısız olan çalışmalar harcadıkları krediyi kullanır; ancak platformdan kaynaklanan bir sorun yüzünden başarısız olan çalışmalar ücretsizdir. AI geçersiz istek göndermeye devam eder ve çalışma bu yüzden başarısız olursa, bu çalışma da günlük ücretsiz düzeltme sınırı içinde ücretlendirilmez. Krediniz bittiği için duran veya sizin durdurduğunuz çalışmalar, kullandıkları kadar ücretlendirilir.
+Başarısız çalışmalar harcadıkları krediyi kullanır, ancak platform kaynaklı bir sorun yüzünden başarısız olan çalışmalardan ücret alınmaz. AI sürekli geçersiz istek gönderir ve çalışma bu yüzden başarısız olursa, günlük ücretsiz düzeltme sınırı içinde o çalışmadan da ücret alınmaz. Sizin durdurduğunuz veya krediniz bittiği için duran çalışmalar kullandıkları kadar ücretlendirilir.
 
-Ücretlendirilmeyen bir çalışma, **Faturalandırma** > **Kullanım** bölümünde kısa bir açıklamayla birlikte **Ücret alınmadı** olarak görünür. Bu çalışmalar harcanan kredilerinize eklenmez.
+Ücret alınmayan çalışmalar **Kullanım Geçmişi**'nde **Ücret alınmadı** olarak görünür ve kullanılan kredilerinize sayılmaz.
 
-Bir çalışma başarısız olursa, 24 saat içinde bir kez ücretsiz yeniden denemek için **Ücretsiz düzelt** seçeneğini tıklayabilirsiniz. Ücretsiz yeniden denemelerin günlük bir sınırı vardır (varsayılan olarak 24 saatte 5).
-
-{/* TODO: confirm Webza's exact daily limit for Fix for free retries. */}
-
-## Kullanım istatistikleri
-
-Kredi kullanımınızın ayrıntılı dökümünü görmek için **Faturalandırma** > **Kullanım** bölümünü açın:
-
-- Proje bazında kullanım
-- AI modeli bazında kullanım
-- Ücret alınmayan çalışmalar ve nedenleri
-
-Hangi projelerin veya modellerin en çok kredi harcadığını görmek için bu bölümü inceleyin.
+Bir çalışma başarısız olursa, 24 saat içinde bir kez ücretsiz yeniden denemek için sohbette **Ücretsiz düzelt**'i seçin. 24 saatte en fazla 5 ücretsiz düzeltme kullanabilirsiniz.
 
 ## AI görselleri
 
-Planınız her ay belirli sayıda AI görseli içerebilir. Güncel sınırınız **Kullanım** sayfasındaki **Mevcut plan** kartında gösterilir.
-
-{/* TODO: confirm AI image allowances for each Webza plan. */}
+Her plan aylık bir AI görsel hakkı içerir: Free'de **20**, Plus'ta **50** ve Premium'da **200**. Kalan görselleriniz **Krediler ve Kullanım** sayfasında gösterilir. Hakkınız bittiğinde AI, bir sonraki aya kadar stok fotoğraflar kullanır.
 
 ## İlgili sayfalar
 
 <CardGroup cols={2}>
   <Card title="Faturalar ve ödeme" icon="receipt" href="/tr/invoices-and-billing">
-    Ödemeleri, faturaları ve işlem geçmişini görün.
+    Aboneliğinizi görün ve faturalarınızı indirin.
   </Card>
 
-  <Card title="Proje sohbeti" icon="message" href="/tr/project-chat">
-    Derleme işlemlerinin ve tekrar denemelerin sohbette nasıl çalıştığını öğrenin.
+  <Card title="Abonelik planları" icon="layer-group" href="/tr/subscription-plans">
+    Free, Plus ve Premium'u karşılaştırın.
   </Card>
 </CardGroup>

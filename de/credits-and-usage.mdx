@@ -1,104 +1,102 @@
 ---
 title: "Credits und Nutzung"
-description: "Verstehen Sie, wie Webza Build-Credits funktionieren, überwachen Sie Ihr Guthaben, und erfahren Sie, wann Credits verbraucht oder erstattet werden."
+description: "Verstehen Sie, wie Webza-Credits funktionieren, prüfen Sie Ihr Guthaben, kaufen Sie Credit-Pakete mit Bonus-Credits und sehen Sie, wann Credits verbraucht oder nicht berechnet werden."
 ---
 
-Build-Credits treiben jede KI-Generierung in Webza an. Jeder Tarif enthält eine feste Menge, und Sie können bei Bedarf zusätzliche Packs erwerben.
+Credits treiben jeden KI-Build in Webza an. Jeder Tarif enthält ein Credit-Kontingent, und Sie können jederzeit mit einem einmaligen Credit-Paket aufstocken. Texte, Preise und Fotos im [Tab Inhalt](/de/edit-content) zu bearbeiten, verbraucht keine Credits.
 
-## Wie Credits funktionieren
+## So funktionieren Credits
 
-Credits werden basierend auf der KI-Token-Nutzung verbraucht. Jede Generierung, Bearbeitung und jeder Build-Aufruf kostet eine kleine Menge Tokens, die in Echtzeit von Ihrem Guthaben abgezogen werden.
+Credits basieren auf der KI-Token-Nutzung: **1 Credit = 1 Token** (Eingabe und Ausgabe zusammen). Jeder Build und jede KI-Bearbeitung verbraucht Credits, die während der Arbeit der KI von Ihrem Guthaben abgezogen werden.
 
-Ihr Tarif bestimmt Ihre monatliche Zuweisung:
-
-| Tarif | Monatliche Zuweisung | Abrechnung |
+| Tarif | Credits | Preis |
 | --- | --- | --- |
-| Free | 2.000.000 Credits (einmalig) | Kein Abonnement |
-| Plus | 7.000.000 Credits pro Monat | \$19,99/Monat |
-| Premium | 20.000.000 Credits pro Monat | \$49,99/Monat |
+| Free | 2.000.000 Credits (einmalig) | Kostenlos |
+| Plus | 7.000.000 Credits pro Monat | \$19.99/Monat oder \$199.90/Jahr |
+| Premium | 20.000.000 Credits pro Monat | \$49.99/Monat oder \$499.90/Jahr |
 
-{/* TODO: confirm whether unused monthly credits roll over to the next month. */}
+Bei jährlicher Zahlung erhalten Sie zwei Monate gratis. Alles Weitere, was jeder Tarif enthält, vergleichen Sie unter [Abonnement-Tarife](/de/subscription-plans).
 
 ## Guthaben prüfen
 
-Ihr verbleibendes Guthaben wird in der oberen Leiste des Dashboards angezeigt, zum Beispiel **20.000.000 / 20.000.000 credits**.
+Ihre verbleibenden Credits sehen Sie in der oberen Leiste des Dashboards. Wählen Sie sie aus, um Ihre Tarif-Credits, Ihren Verbrauch und das Verlängerungsdatum zu sehen.
 
-Die Chat-Kopfzeile zeigt ebenfalls einen Credit-Indikator:
+<Frame>
+  <img src="/images/docs/credits.webp" alt="Die Nutzungsseite mit Credit-Guthaben und Credit-Paketen" />
+</Frame>
 
-- **Standardfarbe**, wenn mehr als 20 % Ihres Guthabens verbleiben.
-- **Gelb**, wenn Ihr Guthaben zwischen 5 % und 20 % liegt. Ein Link **Credits kaufen** erscheint, damit Sie schnell aufladen können.
-- **Rot**, wenn Ihr Guthaben bei 5 % oder weniger liegt.
-- **"Eigenen API-Key verwenden"**, wenn Sie mit Ihrem eigenen Key statt Webza-Credits bauen.
+Für den vollständigen Überblick öffnen Sie **Credits & Nutzung** in der Seitenleiste. Dort sehen Sie:
 
-## Extra-Credits kaufen
+- **Verbleibende Credits** mit Ihrem Monatskontingent und den Tagen bis zur Verlängerung.
+- Eine Schätzung, für wie viele weitere Bearbeitungen Ihr Guthaben reicht.
+- Ihre verbleibenden **KI-Bilder** in diesem Monat.
+- **Nutzungsverlauf**: jeder Build und jede KI-Aktion mit Projekt, Datum und verbrauchten Credits. Wechseln Sie zwischen **Aktueller Monat** und **Gesamt** sowie zwischen **Tarifnutzung** und **Nutzung Ihres API-Schlüssels**.
 
-Wenn Ihnen vor dem nächsten Abrechnungszyklus die Credits ausgehen, öffnen Sie **Abrechnung** → **Nutzung** und klicken Sie auf **Credits kaufen**. Sie können ein einmaliges Credit-Pack mit derselben Zahlungsmethode wie für Ihr Abonnement erwerben. Die Credits werden sofort nach Zahlungsabschluss Ihrem Guthaben gutgeschrieben.
+Auch der Chat im Editor zeigt an, wie viel Ihres Guthabens noch übrig ist.
 
-Credit-Packs verlängern sich nicht automatisch und ändern nicht die monatliche Zuweisung Ihres Tarifs. Pack-Größen und Preise können je nach Tarif variieren.
+## Zusätzliche Credits kaufen
 
-{/* TODO: confirm exact pack sizes and prices for Webza plans. */}
+Credits aufgebraucht, bevor sich Ihr Tarif verlängert? Öffnen Sie **Credits & Nutzung** und wählen Sie unter **Credits hinzufügen** ein Paket:
 
-## Eigenen API-Key verwenden
+| Paket | Bonus | Preis |
+| --- | --- | --- |
+| 1 Million Credits | — | \$4.99 |
+| 5,5 Millionen Credits | +500.000 Bonus | \$19.99 |
+| 17,5 Millionen Credits | +2,5 Millionen Bonus | \$49.99 |
 
-Die Tarife Plus und Premium ermöglichen es Ihnen, einen eigenen KI-Anbieter-API-Key hinzuzufügen. Wenn Sie mit Ihrem eigenen Key bauen, wird die Nutzung weiterhin in Webza gemessen, aber nicht von Ihren Tarif-Credits abgezogen. Sie werden direkt von Ihrem Anbieter abgerechnet.
+Credits werden Ihrem Guthaben gutgeschrieben, sobald die Zahlung bestätigt ist. Credit-Pakete sind Einmalkäufe: Sie verlängern sich nicht und ändern Ihr monatliches Kontingent nicht.
 
-Um dies einzurichten, gehen Sie zu [Einstellungen](/de/settings) → **KI-Einstellungen** und fügen Sie Ihren API-Key ein.
+<Tip>
+  Wenn Sie jeden Monat Credit-Pakete kaufen, ist ein höherer Tarif meist günstiger. Siehe [Abonnement ändern oder kündigen](/de/change-or-cancel-your-subscription).
+</Tip>
+
+## Eigenen API-Schlüssel nutzen
+
+Mit Plus und Premium können Sie den API-Schlüssel Ihres eigenen KI-Anbieters hinzufügen. Wenn Sie mit Ihrem eigenen Schlüssel bauen, wird die Nutzung in Webza weiterhin gemessen, aber nicht von Ihren Tarif-Credits abgezogen; die Abrechnung erfolgt direkt durch Ihren Anbieter. Sie erscheint separat unter **Nutzung Ihres API-Schlüssels**.
+
+Gehen Sie dazu zu [Einstellungen](/de/settings) → **KI-Einstellungen** und fügen Sie Ihren API-Schlüssel hinzu.
 
 ## Wann Credits verbraucht werden
 
-Credits werden verbraucht bei:
+Credits werden verbraucht durch:
 
-- Design-Neugestaltungen
-- **Alle speichern**-Aktionen aus dem Inspector
-- Jedem KI-Build oder jeder Generierungsausführung
+- KI-Builds und Chat-Anfragen, die Ihre Website ändern
+- Design-Neuthemen
+- **Alle speichern** im Inspektor
 
-Credits werden **nicht** verbraucht, während Sie Fragen stellen oder auf die KI-Antwort warten. Nur die eigentliche Build-Ausführung kostet Credits.
+Die Rückfragen der KI zu beantworten, während sie wartet, verbraucht keine Credits. Inhalte im Tab **Inhalt** zu bearbeiten, verbraucht nie Credits.
 
 Einige Faktoren beeinflussen, wie viele Credits ein Lauf verbraucht:
 
-- **Effort**: Höhere [Effort-Einstellungen](/de/editor#aufwand) können mehr Credits kosten.
-- **Abgebrochene Läufe**: Wenn Sie einen Lauf abbrechen, werden die bis dahin verbrauchten Credits berechnet.
-- **Geteilte Projekte**: Die Person, die eine Nachricht sendet, zahlt mit ihrem eigenen Tarif, Credits und KI-Bild-Kontingent.
-- **Zwischengespeicherter Input**: Input, den der KI-Anbieter zwischengespeichert hat, wird zum tatsächlichen, niedrigeren Preis des Anbieters berechnet.
+- **Aufwand**: höhere [Aufwand](/de/editor)-Einstellungen können mehr Credits verbrauchen.
+- **Gestoppte Läufe**: Wenn Sie einen Lauf stoppen, verbraucht er die bis dahin verwendeten Credits.
+- **Geteilte Projekte**: Wer eine Nachricht sendet, bezahlt sie aus dem eigenen Tarif, den eigenen Credits und dem eigenen KI-Bild-Kontingent.
+- **Zwischengespeicherte Eingaben**: Eingaben, die der KI-Anbieter zwischengespeichert hat, werden zu dessen tatsächlichem, niedrigerem Preis berechnet.
 
-## Wenig Credits
+## Wenn die Credits knapp werden
 
-Vor jeder Anfrage prüft die KI, wie viele Credits Ihnen noch verbleiben, und hält ihre Antwort innerhalb dieses Betrags. Wenn Ihnen während eines Builds die Credits ausgehen, beendet die KI den bereits bezahlten Schritt, und der Chat zeigt eine Meldung zum Credit-Limit an.
+Vor jeder Anfrage prüft die KI, wie viele Credits Sie noch haben, und hält ihre Antwort in diesem Rahmen. Gehen Ihnen mitten im Build die Credits aus, schließt die KI den bereits bezahlten Schritt ab, und im Chat erscheint ein Hinweis zum Credit-Limit.
 
 ## Kostenlos beheben
 
-Fehlgeschlagene Läufe nutzen die Credits, die sie verbraucht haben, aber Läufe, die aufgrund eines Plattformproblems fehlschlagen, werden nicht berechnet. Wenn die KI wiederholt ungültige Anfragen sendet und der Lauf deshalb fehlschlägt, wird auch dieser nicht berechnet (innerhalb des täglichen Limits für kostenlose Korrekturen). Läufe, die Sie abbrechen, oder Läufe, die wegen erschöpftem Guthaben stoppen, werden für das, was sie verbraucht haben, berechnet.
+Fehlgeschlagene Läufe verbrauchen die bis dahin genutzten Credits, aber Läufe, die wegen eines Plattformproblems fehlschlagen, werden nicht berechnet. Sendet die KI wiederholt ungültige Anfragen und schlägt der Lauf deshalb fehl, wird auch dieser Lauf im Rahmen des täglichen Limits für kostenlose Korrekturen nicht berechnet. Läufe, die Sie stoppen oder die stoppen, weil Ihre Credits aufgebraucht sind, werden nach ihrem Verbrauch berechnet.
 
-Wenn ein Lauf nicht berechnet wird, erscheint er unter **Abrechnung** → **Nutzung** als **Nicht berechnet** mit einer kurzen Begründung. Diese unberechneten Läufe zählen nicht zu Ihrem verbrauchten Guthaben.
+Nicht berechnete Läufe erscheinen im **Nutzungsverlauf** als **Nicht berechnet** und zählen nicht zu Ihren verbrauchten Credits.
 
-Wenn ein Lauf fehlschlägt, können Sie **Kostenlos beheben** klicken, um einmal innerhalb von 24 Stunden kostenlos erneut zu versuchen. Es gibt ein tägliches Limit für kostenlose Wiederholungen (Standard ist 5 pro 24 Stunden).
-
-{/* TODO: confirm Webza's exact daily limit for Fix for free retries. */}
-
-## Nutzungsstatistiken
-
-Öffnen Sie **Abrechnung** → **Nutzung**, um eine vollständige Aufschlüsselung Ihres Credit-Verbrauchs einzusehen:
-
-- Nutzung nach Projekt
-- Nutzung nach KI-Modell
-- Unberechnete Läufe und Gründe
-
-So erkennen Sie, welche Projekte oder Modelle die meisten Credits verbrauchen.
+Schlägt ein Lauf fehl, wählen Sie im Chat **Kostenlos beheben**, um es innerhalb von 24 Stunden einmal kostenlos erneut zu versuchen. Sie können bis zu 5 kostenlose Korrekturen pro 24 Stunden nutzen.
 
 ## KI-Bilder
 
-Ihr Tarif kann eine monatliche Menge an KI-generierten Bildern enthalten. Das aktuelle Limit wird auf der Karte **Aktueller Plan** innerhalb der Seite **Nutzung** angezeigt.
-
-{/* TODO: confirm AI image allowances for each Webza plan. */}
+Jeder Tarif enthält ein monatliches Kontingent an KI-generierten Bildern: **20** bei Free, **50** bei Plus und **200** bei Premium. Ihre verbleibenden Bilder sehen Sie auf der Seite **Credits & Nutzung**. Ist das Kontingent aufgebraucht, verwendet die KI bis zum nächsten Monat Stockfotos.
 
 ## Verwandte Seiten
 
 <CardGroup cols={2}>
   <Card title="Rechnungen und Abrechnung" icon="receipt" href="/de/invoices-and-billing">
-    Zahlungen, Rechnungen und Transaktionsverlauf einsehen.
+    Abonnement ansehen und Rechnungen herunterladen.
   </Card>
 
-  <Card title="Projekt-Chat" icon="message" href="/de/project-chat">
-    Erfahren Sie, wie Builds und Wiederholungen im Chat funktionieren.
+  <Card title="Abonnement-Tarife" icon="layer-group" href="/de/subscription-plans">
+    Free, Plus und Premium vergleichen.
   </Card>
 </CardGroup>

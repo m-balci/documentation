@@ -1,104 +1,102 @@
 ---
 title: "Crédits et utilisation"
-description: "Comprenez comment fonctionnent les crédits de construction Webza, surveillez votre solde et apprenez quand les crédits sont dépensés ou remboursés."
+description: "Comprenez le fonctionnement des crédits Webza, consultez votre solde, achetez des packs avec crédits bonus et voyez quand les crédits sont consommés ou non facturés."
 ---
 
-Les crédits de construction alimentent chaque génération IA dans Webza. Chaque forfait inclut une allocation fixe, et vous pouvez acheter des packs supplémentaires si vous en manquez en milieu de mois.
+Les crédits alimentent chaque génération IA dans Webza. Chaque offre inclut une allocation de crédits, et vous pouvez recharger avec un pack ponctuel dès que nécessaire. Modifier les textes, prix et photos dans l'[onglet Contenu](/fr/edit-content) n'utilise aucun crédit.
 
-## Comment fonctionnent les crédits
+## Fonctionnement des crédits
 
-Les crédits sont consommés en fonction de l'utilisation des tokens IA. Chaque génération, modification et appel de construction coûte un petit nombre de tokens, qui sont déduits de votre solde en temps réel.
+Les crédits reposent sur l'utilisation de tokens IA : **1 crédit = 1 token** (entrée et sortie confondues). Chaque génération et modification IA consomme des crédits, déduits de votre solde pendant que l'IA travaille.
 
-Votre forfait détermine votre allocation mensuelle :
-
-| Forfait | Allocation mensuelle | Facturation |
+| Offre | Crédits | Prix |
 | --- | --- | --- |
-| Free | 2 000 000 crédits (une seule fois) | Aucun abonnement |
-| Plus | 7 000 000 crédits par mois | 19,99 \$/mois |
-| Premium | 20 000 000 crédits par mois | 49,99 \$/mois |
+| Free | 2 000 000 crédits (une seule fois) | Gratuit |
+| Plus | 7 000 000 crédits par mois | \$19.99/mois ou \$199.90/an |
+| Premium | 20 000 000 crédits par mois | \$49.99/mois ou \$499.90/an |
 
-{/* TODO: confirm whether unused monthly credits roll over to the next month. */}
+La facturation annuelle vous offre deux mois. Voir [Offres d'abonnement](/fr/subscription-plans) pour comparer tout le reste.
 
-## Vérifier votre solde
+## Consulter votre solde
 
-Vos crédits restants apparaissent dans la barre supérieure du tableau de bord, par exemple **20 000 000 / 20 000 000 crédits**.
+Vos crédits restants apparaissent dans la barre supérieure du tableau de bord. Sélectionnez-les pour voir les crédits de votre offre, votre consommation et la date de renouvellement.
 
-L'en-tête du chat affiche également un indicateur de crédits :
+<Frame>
+  <img src="/images/docs/credits.webp" alt="La page Utilisation avec votre solde de crédits et les packs" />
+</Frame>
 
-- **Couleur par défaut** quand il reste plus de 20 % de votre solde.
-- **Jaune** quand votre solde est entre 5 % et 20 %. Un lien **Acheter des crédits** apparaît pour vous permettre de recharger rapidement.
-- **Rouge** quand votre solde est à 5 % ou moins.
-- **"Utilisation de votre clé API"** quand vous construisez avec votre propre clé au lieu des crédits Webza.
+Pour une vue complète, ouvrez **Crédits et utilisation** dans la barre latérale. Vous y trouvez :
+
+- **Crédits restants**, avec votre allocation mensuelle et le nombre de jours avant le renouvellement.
+- Une estimation du nombre de modifications que couvre encore votre solde.
+- Vos **images IA** restantes ce mois-ci.
+- **Historique d'utilisation** : chaque génération et action IA avec son projet, sa date et les crédits utilisés. Basculez entre **Mois en cours** et **Depuis le début**, et entre **Utilisation de l'offre** et **Utilisation de votre clé API**.
+
+Le chat de l'éditeur indique aussi ce qu'il reste de votre solde.
 
 ## Acheter des crédits supplémentaires
 
-Si vous manquez de crédits avant votre prochain cycle de facturation, ouvrez **Facturation** → **Utilisation** et cliquez sur **Acheter des crédits**. Vous pouvez acheter un pack de crédits ponctuel avec le même mode de paiement que celui utilisé pour votre abonnement. Les crédits sont ajoutés à votre solde dès que le paiement est finalisé.
+Plus de crédits avant le renouvellement ? Ouvrez **Crédits et utilisation** et choisissez un pack sous **Ajouter des crédits** :
 
-Les packs de crédits ne se renouvellent pas automatiquement, et ils ne modifient pas l'allocation mensuelle de votre forfait. Les tailles et prix des packs peuvent varier selon le forfait.
+| Pack | Bonus | Prix |
+| --- | --- | --- |
+| 1 million de crédits | — | \$4.99 |
+| 5,5 millions de crédits | +500 000 bonus | \$19.99 |
+| 17,5 millions de crédits | +2,5 millions bonus | \$49.99 |
 
-{/* TODO: confirm exact pack sizes and prices for Webza plans. */}
+Les crédits sont ajoutés à votre solde dès la confirmation du paiement. Les packs sont des achats ponctuels : ils ne se renouvellent pas et ne modifient pas l'allocation mensuelle de votre offre.
+
+<Tip>
+  Si vous achetez des packs chaque mois, une offre supérieure est généralement plus avantageuse. Voir [Changer ou résilier votre abonnement](/fr/change-or-cancel-your-subscription).
+</Tip>
 
 ## Utiliser votre propre clé API
 
-Les forfaits Plus et Premium vous permettent d'ajouter votre propre clé API de fournisseur IA. Quand vous construisez avec votre propre clé, l'utilisation est toujours mesurée dans Webza mais elle n'est pas déduite de vos crédits de forfait. Vous êtes facturé directement par votre fournisseur.
+Plus et Premium vous permettent d'ajouter la clé API de votre propre fournisseur d'IA. Avec votre clé, l'utilisation reste mesurée dans Webza mais n'est pas déduite des crédits de votre offre, et vous êtes facturé directement par votre fournisseur. Elle apparaît séparément sous **Utilisation de votre clé API**.
 
-Pour configurer cela, allez dans [Paramètres](/fr/settings) → **Paramètres IA** et collez votre clé API.
+Pour la configurer, allez dans [Paramètres](/fr/settings) → **Paramètres IA** et ajoutez votre clé API.
 
-## Quand les crédits sont dépensés
+## Quand les crédits sont consommés
 
-Les crédits sont consommés lors de :
+Les crédits sont utilisés par :
 
-- Retheming de design
-- Actions **Tout enregistrer** depuis l'inspecteur
-- Toute construction ou génération IA
+- Les générations IA et les demandes de chat qui modifient votre site
+- Le changement de thème de design
+- **Tout enregistrer** dans l'inspecteur
 
-Les crédits ne sont **pas** consommés quand vous posez des questions ou attendez la réponse de l'IA. Seule l'exécution réelle de la construction coûte des crédits.
+Répondre aux questions de clarification de l'IA pendant qu'elle attend n'utilise pas de crédits. Modifier le contenu dans l'onglet **Contenu** n'utilise jamais de crédits.
 
-Quelques éléments influencent le nombre de crédits consommés par une exécution :
+Quelques éléments influencent la consommation d'une exécution :
 
-- **Effort** : les paramètres d'effort plus élevés peuvent consommer plus de crédits. Voir [Effort](/fr/editor#effort).
-- **Exécutions arrêtées** : si vous arrêtez une exécution, elle consomme les crédits qu'elle a déjà dépensés.
-- **Projets partagés** : la personne qui envoie un message paie avec son propre forfait, ses crédits et son allocation d'images IA.
-- **Entrée en cache** : l'entrée mise en cache par le fournisseur IA est comptabilisée au prix réel, plus bas, de ce fournisseur.
+- **Effort** : des réglages d'[effort](/fr/editor) plus élevés peuvent consommer plus de crédits.
+- **Exécutions arrêtées** : si vous arrêtez une exécution, elle consomme les crédits utilisés jusque-là.
+- **Projets partagés** : la personne qui envoie un message le paie avec sa propre offre, ses crédits et son quota d'images IA.
+- **Entrées en cache** : les entrées mises en cache par le fournisseur d'IA sont comptées à son prix réel, plus bas.
 
-## Manquer de crédits
+## Quand vos crédits s'épuisent
 
-Avant chaque requête, l'IA vérifie combien de crédits il vous reste et garde sa réponse dans cette limite. Si vous tombez à court en cours de construction, l'IA termine l'étape déjà payée, et le chat affiche un avis de limite de crédits.
+Avant chaque demande, l'IA vérifie combien de crédits il vous reste et adapte sa réponse à ce montant. Si vous en manquez en cours de génération, l'IA termine l'étape déjà payée et le chat affiche un avis de limite de crédits.
 
 ## Correction gratuite
 
-Les exécutions qui échouent consomment les crédits qu'elles ont dépensés, mais les exécutions qui échouent à cause d'un problème de plateforme ne sont pas facturées. Si l'IA continue d'envoyer des requêtes invalides et que l'exécution échoue pour cette raison, cette exécution n'est pas facturée non plus, dans la limite quotidienne de correction gratuite. Les exécutions que vous arrêtez, ou celles qui s'arrêtent parce que vous avez manqué de crédits, sont facturées pour ce qu'elles ont consommé.
+Les exécutions échouées consomment les crédits utilisés, mais celles qui échouent à cause d'un problème de la plateforme ne sont pas facturées. Si l'IA envoie sans cesse des requêtes invalides et que l'exécution échoue pour cette raison, elle n'est pas facturée non plus, dans la limite quotidienne de corrections gratuites. Les exécutions que vous arrêtez, ou qui s'arrêtent faute de crédits, sont facturées selon leur consommation.
 
-Quand une exécution n'est pas facturée, elle apparaît dans **Facturation** → **Utilisation** comme **Non facturé** avec une courte raison. Ces exécutions non facturées ne comptent pas dans vos crédits utilisés.
+Les exécutions non facturées apparaissent dans l'**Historique d'utilisation** comme **Non facturé** et ne comptent pas dans vos crédits utilisés.
 
-Si une exécution échoue, vous pouvez cliquer sur **Corriger gratuitement** pour réessayer une fois dans les 24 heures sans frais. Il existe une limite quotidienne pour les réessais gratuits (la valeur par défaut est de 5 par 24 heures).
-
-{/* TODO: confirm Webza's exact daily limit for Fix for free retries. */}
-
-## Statistiques d'utilisation
-
-Ouvrez **Facturation** → **Utilisation** pour voir un détail complet de votre consommation de crédits :
-
-- Utilisation par projet
-- Utilisation par modèle IA
-- Exécutions non facturées et raisons
-
-Cela vous aide à identifier quels projets ou modèles consomment le plus de crédits.
+Si une exécution échoue, sélectionnez **Corriger gratuitement** dans le chat pour réessayer une fois gratuitement dans les 24 heures. Vous pouvez utiliser jusqu'à 5 corrections gratuites par 24 heures.
 
 ## Images IA
 
-Votre forfait peut inclure une allocation mensuelle d'images générées par IA. La limite actuelle est affichée sur la carte **Forfait actuel** dans la page **Utilisation**.
+Chaque offre inclut un quota mensuel d'images générées par l'IA : **20** avec Free, **50** avec Plus et **200** avec Premium. Vos images restantes s'affichent sur la page **Crédits et utilisation**. Une fois le quota épuisé, l'IA utilise des photos de banque d'images jusqu'au mois suivant.
 
-{/* TODO: confirm AI image allowances for each Webza plan. */}
-
-## Pages connexes
+## Pages associées
 
 <CardGroup cols={2}>
-  <Card title="Factures et paiement" icon="receipt" href="/fr/invoices-and-billing">
-    Consultez les paiements, les factures et l'historique des transactions.
+  <Card title="Factures et facturation" icon="receipt" href="/fr/invoices-and-billing">
+    Consultez votre abonnement et téléchargez vos factures.
   </Card>
 
-  <Card title="Chat de projet" icon="message" href="/fr/project-chat">
-    Découvrez comment fonctionnent les constructions et les réessais dans le chat.
+  <Card title="Offres d'abonnement" icon="layer-group" href="/fr/subscription-plans">
+    Comparez Free, Plus et Premium.
   </Card>
 </CardGroup>
