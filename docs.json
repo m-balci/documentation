@@ -153,7 +153,9 @@
                       "de/preview",
                       "de/code-editor",
                       "de/settings",
-                      "de/find-a-project"
+                      "de/find-a-project",
+                      "de/edit-content",
+                      "de/form-messages"
                     ]
                   },
                   "de/templates",
@@ -183,7 +185,8 @@
                 "icon": "globe",
                 "pages": [
                   "de/publish",
-                  "de/custom-domains"
+                  "de/custom-domains",
+                  "de/free-domain"
                 ]
               },
               {
@@ -201,7 +204,8 @@
                 "icon": "life-ring",
                 "pages": [
                   "de/help/prompting-tips",
-                  "de/help/support-tickets"
+                  "de/help/support-tickets",
+                  "de/help/help-center"
                 ]
               }
             ]
@@ -259,7 +263,9 @@
                       "es/preview",
                       "es/code-editor",
                       "es/settings",
-                      "es/find-a-project"
+                      "es/find-a-project",
+                      "es/edit-content",
+                      "es/form-messages"
                     ]
                   },
                   "es/templates",
@@ -289,7 +295,8 @@
                 "icon": "globe",
                 "pages": [
                   "es/publish",
-                  "es/custom-domains"
+                  "es/custom-domains",
+                  "es/free-domain"
                 ]
               },
               {
@@ -307,7 +314,8 @@
                 "icon": "life-ring",
                 "pages": [
                   "es/help/prompting-tips",
-                  "es/help/support-tickets"
+                  "es/help/support-tickets",
+                  "es/help/help-center"
                 ]
               }
             ]
@@ -365,7 +373,9 @@
                       "fr/preview",
                       "fr/code-editor",
                       "fr/settings",
-                      "fr/find-a-project"
+                      "fr/find-a-project",
+                      "fr/edit-content",
+                      "fr/form-messages"
                     ]
                   },
                   "fr/templates",
@@ -395,7 +405,8 @@
                 "icon": "globe",
                 "pages": [
                   "fr/publish",
-                  "fr/custom-domains"
+                  "fr/custom-domains",
+                  "fr/free-domain"
                 ]
               },
               {
@@ -413,7 +424,8 @@
                 "icon": "life-ring",
                 "pages": [
                   "fr/help/prompting-tips",
-                  "fr/help/support-tickets"
+                  "fr/help/support-tickets",
+                  "fr/help/help-center"
                 ]
               }
             ]
@@ -471,7 +483,9 @@
                       "it/preview",
                       "it/code-editor",
                       "it/settings",
-                      "it/find-a-project"
+                      "it/find-a-project",
+                      "it/edit-content",
+                      "it/form-messages"
                     ]
                   },
                   "it/templates",
@@ -501,7 +515,8 @@
                 "icon": "globe",
                 "pages": [
                   "it/publish",
-                  "it/custom-domains"
+                  "it/custom-domains",
+                  "it/free-domain"
                 ]
               },
               {
@@ -519,7 +534,8 @@
                 "icon": "life-ring",
                 "pages": [
                   "it/help/prompting-tips",
-                  "it/help/support-tickets"
+                  "it/help/support-tickets",
+                  "it/help/help-center"
                 ]
               }
             ]
@@ -577,7 +593,9 @@
                       "pt-br/preview",
                       "pt-br/code-editor",
                       "pt-br/settings",
-                      "pt-br/find-a-project"
+                      "pt-br/find-a-project",
+                      "pt-br/edit-content",
+                      "pt-br/form-messages"
                     ]
                   },
                   "pt-br/templates",
@@ -607,7 +625,8 @@
                 "icon": "globe",
                 "pages": [
                   "pt-br/publish",
-                  "pt-br/custom-domains"
+                  "pt-br/custom-domains",
+                  "pt-br/free-domain"
                 ]
               },
               {
@@ -625,7 +644,8 @@
                 "icon": "life-ring",
                 "pages": [
                   "pt-br/help/prompting-tips",
-                  "pt-br/help/support-tickets"
+                  "pt-br/help/support-tickets",
+                  "pt-br/help/help-center"
                 ]
               }
             ]
@@ -683,7 +703,9 @@
                       "tr/preview",
                       "tr/code-editor",
                       "tr/settings",
-                      "tr/find-a-project"
+                      "tr/find-a-project",
+                      "tr/edit-content",
+                      "tr/form-messages"
                     ]
                   },
                   "tr/templates",
@@ -713,7 +735,8 @@
                 "icon": "globe",
                 "pages": [
                   "tr/publish",
-                  "tr/custom-domains"
+                  "tr/custom-domains",
+                  "tr/free-domain"
                 ]
               },
               {
@@ -731,7 +754,8 @@
                 "icon": "life-ring",
                 "pages": [
                   "tr/help/prompting-tips",
-                  "tr/help/support-tickets"
+                  "tr/help/support-tickets",
+                  "tr/help/help-center"
                 ]
               }
             ]
@@ -789,7 +813,9 @@
                       "ru/preview",
                       "ru/code-editor",
                       "ru/settings",
-                      "ru/find-a-project"
+                      "ru/find-a-project",
+                      "ru/edit-content",
+                      "ru/form-messages"
                     ]
                   },
                   "ru/templates",
@@ -819,7 +845,8 @@
                 "icon": "globe",
                 "pages": [
                   "ru/publish",
-                  "ru/custom-domains"
+                  "ru/custom-domains",
+                  "ru/free-domain"
                 ]
               },
               {
@@ -837,7 +864,8 @@
                 "icon": "life-ring",
                 "pages": [
                   "ru/help/prompting-tips",
-                  "ru/help/support-tickets"
+                  "ru/help/support-tickets",
+                  "ru/help/help-center"
                 ]
               }
             ]
@@ -895,7 +923,9 @@
                       "zh/preview",
                       "zh/code-editor",
                       "zh/settings",
-                      "zh/find-a-project"
+                      "zh/find-a-project",
+                      "zh/edit-content",
+                      "zh/form-messages"
                     ]
                   },
                   "zh/templates",
@@ -925,7 +955,8 @@
                 "icon": "globe",
                 "pages": [
                   "zh/publish",
-                  "zh/custom-domains"
+                  "zh/custom-domains",
+                  "zh/free-domain"
                 ]
               },
               {
@@ -943,7 +974,8 @@
                 "icon": "life-ring",
                 "pages": [
                   "zh/help/prompting-tips",
-                  "zh/help/support-tickets"
+                  "zh/help/support-tickets",
+                  "zh/help/help-center"
                 ]
               }
             ]
@@ -1001,7 +1033,9 @@
                       "ko/preview",
                       "ko/code-editor",
                       "ko/settings",
-                      "ko/find-a-project"
+                      "ko/find-a-project",
+                      "ko/edit-content",
+                      "ko/form-messages"
                     ]
                   },
                   "ko/templates",
@@ -1031,7 +1065,8 @@
                 "icon": "globe",
                 "pages": [
                   "ko/publish",
-                  "ko/custom-domains"
+                  "ko/custom-domains",
+                  "ko/free-domain"
                 ]
               },
               {
@@ -1049,7 +1084,8 @@
                 "icon": "life-ring",
                 "pages": [
                   "ko/help/prompting-tips",
-                  "ko/help/support-tickets"
+                  "ko/help/support-tickets",
+                  "ko/help/help-center"
                 ]
               }
             ]
@@ -1107,7 +1143,9 @@
                       "ar/preview",
                       "ar/code-editor",
                       "ar/settings",
-                      "ar/find-a-project"
+                      "ar/find-a-project",
+                      "ar/edit-content",
+                      "ar/form-messages"
                     ]
                   },
                   "ar/templates",
@@ -1137,7 +1175,8 @@
                 "icon": "globe",
                 "pages": [
                   "ar/publish",
-                  "ar/custom-domains"
+                  "ar/custom-domains",
+                  "ar/free-domain"
                 ]
               },
               {
@@ -1155,7 +1194,8 @@
                 "icon": "life-ring",
                 "pages": [
                   "ar/help/prompting-tips",
-                  "ar/help/support-tickets"
+                  "ar/help/support-tickets",
+                  "ar/help/help-center"
                 ]
               }
             ]
@@ -1213,7 +1253,9 @@
                       "ja/preview",
                       "ja/code-editor",
                       "ja/settings",
-                      "ja/find-a-project"
+                      "ja/find-a-project",
+                      "ja/edit-content",
+                      "ja/form-messages"
                     ]
                   },
                   "ja/templates",
@@ -1243,7 +1285,8 @@
                 "icon": "globe",
                 "pages": [
                   "ja/publish",
-                  "ja/custom-domains"
+                  "ja/custom-domains",
+                  "ja/free-domain"
                 ]
               },
               {
@@ -1261,7 +1304,8 @@
                 "icon": "life-ring",
                 "pages": [
                   "ja/help/prompting-tips",
-                  "ja/help/support-tickets"
+                  "ja/help/support-tickets",
+                  "ja/help/help-center"
                 ]
               }
             ]
