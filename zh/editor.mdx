@@ -5,11 +5,14 @@ description: "Webza 项目编辑器的概览，包括布局、工具栏和键盘
 
 项目编辑器是您点击控制台中项目卡片上的**开始**后进入的工作区。它将聊天、预览、代码和设置整合在一个地方，让您无需切换标签页即可构建和优化网站。
 
-{/* TODO: Add an annotated screenshot of the editor with the chat panel, preview, toolbar, and settings tab labeled */}
 
 ## 编辑器布局
 
-编辑器分为三个主要区域：
+编辑器左侧是项目对话，右侧有四个选项卡：**预览**、**代码**、**内容** 和 **设置**。
+
+<Frame>
+  <img src="/images/docs/editor-overview.webp" alt="左侧为对话、右侧为实时预览的项目编辑器" />
+</Frame>
 
 <CardGroup cols={2}>
   <Card title="项目聊天" icon="message" href="/zh/project-chat">
@@ -24,10 +27,16 @@ description: "Webza 项目编辑器的概览，包括布局、工具栏和键盘
     直接检查和编辑文件，支持语法高亮、搜索和保存。基于 Monaco 编辑器构建。
   </Card>
 
+  <Card title="内容" icon="pen-to-square" href="/zh/edit-content">
+    无需 AI、不耗积分，自行编辑文字、价格、照片、营业时间和表单消息。
+  </Card>
+
   <Card title="设置" icon="gear" href="/zh/settings">
     管理域名、分析、SEO 和其他项目级选项。
   </Card>
 </CardGroup>
+
+在手机上，使用屏幕底部的栏在 **对话**、**预览** 和 **内容** 之间切换。
 
 您可以折叠聊天面板，让预览占据全宽。当您专注于设计细节且不需要 AI 协助时，这很有用。
 
@@ -35,8 +44,13 @@ description: "Webza 项目编辑器的概览，包括布局、工具栏和键盘
 
 顶部工具栏提供当前项目的快捷操作：
 
+<Frame>
+  <img src="/images/docs/editor-tabs.webp" alt="编辑器工具栏中的预览、代码、内容和设置选项卡" />
+</Frame>
+
 - **发布**：打开发布流程，将您的网站上线。请参阅[发布](/zh/publish)。
 - **重新构建**：从最新代码重新构建项目。如果预览看起来不同步，请使用此功能。
+- **打开**：在新的浏览器标签页中打开网站的最新预览。
 - **重新播放导览**：**重新构建**旁边的圆形箭头按钮可重新播放编辑器引导导览。
 - **导出**：如果您的套餐包含代码导出（Plus 或 Premium），此按钮会下载完整的源代码 ZIP 文件，可部署到 Vercel 或托管到任何您选择的地方。
 - **下载主题**：对于主题项目，此按钮会返回可安装的 WordPress 块主题或 Shopify Online Store 2.0 主题 ZIP 文件，而非完整的源代码导出。

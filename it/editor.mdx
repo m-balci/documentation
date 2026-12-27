@@ -5,11 +5,14 @@ description: "Panoramica dell'editor di progetto Webza, del suo layout, della ba
 
 L'editor di progetto è l'area di lavoro in cui entri dopo aver cliccato **Inizia** su una card di progetto nella dashboard. Riunisce chat, preview, codice e impostazioni in un unico posto, così puoi costruire e perfezionare il tuo sito senza cambiare schede.
 
-{/* TODO: Add an annotated screenshot of the editor with the chat panel, preview, toolbar, and settings tab labeled */}
 
 ## Layout dell'editor
 
-L'editor è diviso in tre aree principali:
+L'editor ha la chat del progetto a sinistra e quattro schede a destra: **Anteprima**, **Codice**, **Contenuti** e **Impostazioni**.
+
+<Frame>
+  <img src="/images/docs/editor-overview.webp" alt="L'editor del progetto con la chat a sinistra e l'anteprima a destra" />
+</Frame>
 
 <CardGroup cols={2}>
   <Card title="Chat del progetto" icon="message" href="/it/project-chat">
@@ -24,10 +27,16 @@ L'editor è diviso in tre aree principali:
     Ispeziona e modifica i file direttamente con evidenziazione della sintassi, ricerca e salvataggio. Basato sull'editor Monaco.
   </Card>
 
+  <Card title="Contenuti" icon="pen-to-square" href="/it/edit-content">
+    Modifica da solo testi, prezzi, foto, orari e messaggi dei moduli, senza IA e senza crediti.
+  </Card>
+
   <Card title="Impostazioni" icon="gear" href="/it/settings">
     Gestisci domini, analytics, SEO e altre opzioni a livello di progetto.
   </Card>
 </CardGroup>
+
+Sul telefono, passa da **Chat** ad **Anteprima** o **Contenuti** con la barra in fondo allo schermo.
 
 Puoi comprimere il pannello della chat per dare alla preview la larghezza massima. Questo è utile quando ti concentri sui dettagli del design e non hai bisogno dell'assistenza AI.
 
@@ -35,8 +44,13 @@ Puoi comprimere il pannello della chat per dare alla preview la larghezza massim
 
 La barra degli strumenti in cima ti offre azioni rapide per il progetto corrente:
 
+<Frame>
+  <img src="/images/docs/editor-tabs.webp" alt="Le schede Anteprima, Codice, Contenuti e Impostazioni nella barra dell'editor" />
+</Frame>
+
 - **Pubblica**: Apre il flusso di pubblicazione per mettere il tuo sito live. Vedi [Pubblica](/it/publish).
 - **Ricostruisci**: Ricostruisce il progetto dall'ultimo codice. Usalo se la preview sembra non sincronizzata.
+- **Apri**: apre l'anteprima più recente del sito in una nuova scheda del browser.
 - **Riproduci tour**: Il pulsante a freccia circolare accanto a **Ricostruisci** riproduce il tour guidato dell'editor.
 - **Esporta**: Se il tuo piano include l'esportazione del codice (Plus o Premium), questo pulsante scarica il codice sorgente completo come file ZIP pronto per il deploy su Vercel o per l'hosting dove preferisci.
 - **Scarica tema (.zip)**: Per i progetti tema, restituisce il tema a blocchi WordPress o il tema Shopify Online Store 2.0 installabile come file ZIP invece dell'esportazione completa del codice.

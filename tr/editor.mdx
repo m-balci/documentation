@@ -5,11 +5,14 @@ description: "Webza proje editörüne genel bakış, düzeni, araç çubuğu ve 
 
 Proje editörü, kontrol panelinde bir proje kartı üzerinde **Başlat**'ı tıkladıktan sonra açılan çalışma alanıdır. Sohbet, önizleme, kod ve ayarları tek bir yerde toplayarak sekme değiştirmeden sitenizi oluşturup geliştirmenizi sağlar.
 
-{/* TODO: Add an annotated screenshot of the editor with the chat panel, preview, toolbar, and settings tab labeled */}
 
 ## Editör düzeni
 
-Editör üç ana alana ayrılır:
+Editörün solunda proje sohbeti, sağında dört sekme bulunur: **Önizleme**, **Kod**, **İçerik** ve **Ayarlar**.
+
+<Frame>
+  <img src="/images/docs/editor-overview.webp" alt="Solda sohbet, sağda canlı önizleme ile proje editörü" />
+</Frame>
 
 <CardGroup cols={2}>
   <Card title="Proje sohbeti" icon="message" href="/tr/project-chat">
@@ -24,10 +27,16 @@ Editör üç ana alana ayrılır:
     Dosyaları sözdizimi vurgulama, arama ve kaydetme özellikleriyle doğrudan inceleyip düzenleyin. Monaco editörü üzerine kuruludur.
   </Card>
 
+  <Card title="İçerik" icon="pen-to-square" href="/tr/edit-content">
+    Metinleri, fiyatları, fotoğrafları, çalışma saatlerini ve form mesajlarını AI ve kredi kullanmadan kendiniz düzenleyin.
+  </Card>
+
   <Card title="Ayarlar" icon="gear" href="/tr/settings">
     Alan adlarını, analitikleri, SEO ayarlarını ve diğer proje düzeyindeki seçenekleri yönetin.
   </Card>
 </CardGroup>
+
+Telefonda ekranın altındaki çubukla **Sohbet**, **Önizleme** ve **İçerik** arasında geçiş yapın.
 
 Sohbet panelini daraltarak önizlemeyi tam ekran görebilirsiniz. Bu, tasarım detaylarına odaklandığınız ve yapay zeka yardımına ihtiyaç duymadığınız zamanlarda işinize yarar.
 
@@ -35,8 +44,13 @@ Sohbet panelini daraltarak önizlemeyi tam ekran görebilirsiniz. Bu, tasarım d
 
 Üst araç çubuğu, mevcut proje için hızlı eylemler sunar:
 
+<Frame>
+  <img src="/images/docs/editor-tabs.webp" alt="Editör araç çubuğundaki Önizleme, Kod, İçerik ve Ayarlar sekmeleri" />
+</Frame>
+
 - **Yayınla**: Sitenizi canlı hale getirmek için yayınlama akışını açar. [Yayınla](/tr/publish) sayfasına bakın.
 - **Yeniden oluştur**: Projeyi en güncel koddan yeniden oluşturur. Önizleme güncel görünmüyorsa bunu kullanın.
+- **Aç**: Sitenizin en güncel önizlemesini yeni bir tarayıcı sekmesinde açar.
 - **Turu tekrar başlat**: **Yeniden oluştur**'un yanındaki dairesel ok düğmesi, rehberli editör turunu yeniden başlatır.
 - **Dışa aktar**: Planınız kod dışa aktarımını içeriyorsa (Plus veya Premium), bu düğme tüm kaynak kodunu ZIP dosyası olarak indirir. Bu dosyayı doğrudan Vercel'de yayınlayabilir veya istediğiniz yerde barındırabilirsiniz.
 - **Tema indir (.zip)**: Tema projelerinde bu düğme, kaynak kodu yerine kurulmaya hazır bir WordPress blok teması veya Shopify Online Store 2.0 teması ZIP dosyası indirir.

@@ -9,7 +9,11 @@ L'éditeur de projet est l'espace de travail dans lequel vous entrez après avoi
 
 ## Mise en page de l'éditeur
 
-L'éditeur est divisé en trois zones principales :
+L'éditeur affiche le chat du projet à gauche et quatre onglets à droite : **Aperçu**, **Code**, **Contenu** et **Paramètres**.
+
+<Frame>
+  <img src="/images/docs/editor-overview.webp" alt="L'éditeur de projet avec le chat à gauche et l'aperçu en direct à droite" />
+</Frame>
 
 <CardGroup cols={2}>
   <Card title="Discussion de projet" icon="message" href="/fr/project-chat">
@@ -24,10 +28,16 @@ L'éditeur est divisé en trois zones principales :
     Inspectez et éditez des fichiers directement avec la coloration syntaxique, la recherche et la sauvegarde. Basé sur l'éditeur Monaco.
   </Card>
 
+  <Card title="Contenu" icon="pen-to-square" href="/fr/edit-content">
+    Modifiez vous-même textes, prix, photos, horaires et messages des formulaires, sans IA et sans crédits.
+  </Card>
+
   <Card title="Paramètres" icon="gear" href="/fr/settings">
     Gérer les domaines, les analyses, le référencement et d'autres options au niveau du projet.
   </Card>
 </CardGroup>
+
+Sur téléphone, passez de **Chat** à **Aperçu** ou **Contenu** avec la barre en bas de l'écran.
 
 Vous pouvez réduire le panneau de discussion pour donner à l'aperçu toute la largeur. Cela est utile lorsque vous vous concentrez sur les détails du design et que vous n'avez pas besoin de l'assistance de l'IA.
 
@@ -35,8 +45,13 @@ Vous pouvez réduire le panneau de discussion pour donner à l'aperçu toute la 
 
 La barre d'outils supérieure vous donne des actions rapides pour le projet en cours :
 
+<Frame>
+  <img src="/images/docs/editor-tabs.webp" alt="Les onglets Aperçu, Code, Contenu et Paramètres dans la barre d'outils" />
+</Frame>
+
 - **Publier** : Ouvre le flux de publication pour mettre votre site en ligne. Consultez [Publier](/fr/publish).
 - **Reconstruire** : Reconstruit le projet à partir du dernier code. Utilisez ceci si l'aperçu semble désynchronisé.
+- **Ouvrir** : ouvre le dernier aperçu de votre site dans un nouvel onglet du navigateur.
 - **Rejouer la visite** : Le bouton flèche circulaire à côté de **Reconstruire** rejoue la visite guidée de l'éditeur.
 - **Exporter** : Si votre plan inclut l'exportation de code (Plus ou Premium), ce bouton télécharge le code source complet sous forme de fichier ZIP prêt à être déployé sur Vercel ou hébergé où vous le souhaitez.
 - **Télécharger le thème** : Pour les projets de thème, cela retourne le thème WordPress bloc installable ou le thème Shopify Online Store 2.0 sous forme de fichier ZIP au lieu de l'exportation complète du code.

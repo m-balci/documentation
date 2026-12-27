@@ -5,11 +5,14 @@ description: "Übersicht über den Webza-Projekteditor, sein Layout, die Toolbar
 
 Der Projekteditor ist der Arbeitsbereich, in den Sie gelangen, nachdem Sie auf einem Projektkarte in der Übersicht auf **Starten** klicken. Er vereint Chat, Vorschau, Code und Einstellungen an einem Ort, sodass Sie Ihre Website erstellen und verfeinern können, ohne Tabs zu wechseln.
 
-{/* TODO: Add an annotated screenshot of the editor with the chat panel, preview, toolbar, and settings tab labeled */}
 
 ## Editor-Layout
 
-Der Editor ist in drei Hauptbereiche unterteilt:
+Der Editor zeigt links den Projekt-Chat und rechts vier Tabs: **Vorschau**, **Code**, **Inhalt** und **Einstellungen**.
+
+<Frame>
+  <img src="/images/docs/editor-overview.webp" alt="Der Projekteditor mit dem Chat links und der Live-Vorschau rechts" />
+</Frame>
 
 <CardGroup cols={2}>
   <Card title="Projekt-Chat" icon="message" href="/de/project-chat">
@@ -24,10 +27,16 @@ Der Editor ist in drei Hauptbereiche unterteilt:
     Durchsuchen und bearbeiten Sie Dateien direkt mit Syntaxhervorhebung, Suche und Speicherung. Basiert auf dem Monaco-Editor.
   </Card>
 
+  <Card title="Inhalt" icon="pen-to-square" href="/de/edit-content">
+    Texte, Preise, Fotos, Öffnungszeiten und Formularnachrichten selbst bearbeiten – ohne KI und ohne Credits.
+  </Card>
+
   <Card title="Einstellungen" icon="gear" href="/de/settings">
     Verwalten Sie Domains, Analytics, SEO und andere projektbezogene Optionen.
   </Card>
 </CardGroup>
+
+Auf dem Smartphone wechseln Sie über die Leiste unten am Bildschirm zwischen **Chat**, **Vorschau** und **Inhalt**.
 
 Sie können das Chat-Panel einklappen, um der Vorschau die volle Breite zu geben. Das ist nützlich, wenn Sie sich auf Design-Details konzentrieren und keine KI-Unterstützung benötigen.
 
@@ -35,8 +44,13 @@ Sie können das Chat-Panel einklappen, um der Vorschau die volle Breite zu geben
 
 Die obere Toolbar bietet Ihnen schnelle Aktionen für das aktuelle Projekt:
 
+<Frame>
+  <img src="/images/docs/editor-tabs.webp" alt="Die Tabs Vorschau, Code, Inhalt und Einstellungen in der Editor-Toolbar" />
+</Frame>
+
 - **Veröffentlichen**: Öffnet den Veröffentlichungsablauf, damit Sie Ihre Website live schalten können. Siehe [Veröffentlichen](/de/publish).
 - **Neu erstellen**: Baut das Projekt aus dem aktuellen Code neu auf. Verwenden Sie dies, wenn die Vorschau nicht mehr synchron aussieht.
+- **Öffnen**: Öffnet die neueste Vorschau Ihrer Website in einem neuen Browser-Tab.
 - **Tour wiederholen**: Die Schaltfläche mit dem Kreispfeil neben **Neu erstellen** spielt die geführte Editor-Tour erneut ab.
 - **Exportieren**: Wenn Ihr Plan Code-Export umfasst (Plus oder Premium), lädt diese Schaltfläche den vollständigen Quellcode als ZIP-Datei herunter, die bereit für die Bereitstellung auf Vercel oder für das Hosting an einem Ort Ihrer Wahl ist.
 - **Theme herunterladen**: Bei Theme-Projekten liefert diese Schaltfläche das installierbare WordPress-Block-Theme oder das Shopify Online Store 2.0-Theme als ZIP-Datei anstelle des vollständigen Quellcode-Exports.

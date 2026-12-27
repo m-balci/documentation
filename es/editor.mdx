@@ -5,11 +5,14 @@ description: "Visión general del editor de proyectos de Webza, su diseño, barr
 
 El editor de proyectos es el espacio de trabajo al que entras después de hacer clic en **Empezar** en la tarjeta de un proyecto en el panel de control. Reúne el chat, la vista previa, el código y la configuración en un solo lugar para que puedas crear y refinar tu sitio sin cambiar de pestaña.
 
-{/* TODO: Add an annotated screenshot of the editor with the chat panel, preview, toolbar, and settings tab labeled */}
 
 ## Diseño del editor
 
-El editor se divide en tres áreas principales:
+El editor tiene el chat del proyecto a la izquierda y cuatro pestañas a la derecha: **Vista previa**, **Código**, **Contenido** y **Ajustes**.
+
+<Frame>
+  <img src="/images/docs/editor-overview.webp" alt="El editor del proyecto con el chat a la izquierda y la vista previa a la derecha" />
+</Frame>
 
 <CardGroup cols={2}>
   <Card title="Chat del proyecto" icon="message" href="/es/project-chat">
@@ -24,10 +27,16 @@ El editor se divide en tres áreas principales:
     Inspecciona y edita archivos directamente con resaltado de sintaxis, búsqueda y guardado. Basado en el editor Monaco.
   </Card>
 
+  <Card title="Contenido" icon="pen-to-square" href="/es/edit-content">
+    Edita tú mismo textos, precios, fotos, horarios y mensajes de formularios, sin IA y sin créditos.
+  </Card>
+
   <Card title="Configuración" icon="gear" href="/es/settings">
     Gestiona dominios, analíticas, SEO y otras opciones a nivel de proyecto.
   </Card>
 </CardGroup>
+
+En el teléfono, cambia entre **Chat**, **Vista previa** y **Contenido** con la barra de la parte inferior de la pantalla.
 
 Puedes colapsar el panel de chat para dar a la vista previa el ancho completo. Esto es útil cuando te enfocas en los detalles del diseño y no necesitas la asistencia de la IA.
 
@@ -35,8 +44,13 @@ Puedes colapsar el panel de chat para dar a la vista previa el ancho completo. E
 
 La barra de herramientas superior te ofrece acciones rápidas para el proyecto actual:
 
+<Frame>
+  <img src="/images/docs/editor-tabs.webp" alt="Las pestañas Vista previa, Código, Contenido y Ajustes en la barra del editor" />
+</Frame>
+
 - **Publicar**: Abre el flujo de publicación para que puedas poner tu sitio en línea. Consulta [Publicar](/es/publish).
 - **Reconstruir**: Reconstruye el proyecto a partir del código más reciente. Úsalo si la vista previa parece desincronizada.
+- **Abrir**: abre la última vista previa de tu sitio en una pestaña nueva del navegador.
 - **Repetir recorrido**: El botón de flecha circular junto a **Reconstruir** reproduce el recorrido guiado del editor.
 - **Exportar**: Si tu plan incluye exportación de código (Plus o Premium), este botón descarga el código fuente completo como un archivo ZIP listo para desplegar en Vercel o alojar donde prefieras.
 - **Descargar tema**: Para proyectos de temas, esto devuelve el tema de bloques de WordPress instalable o el tema Shopify Online Store 2.0 como un archivo ZIP en lugar de la exportación completa del código.
