@@ -5,11 +5,13 @@ description: "Aprende a navegar por el panel de control de Webza, iniciar nuevos
 
 El panel de control es tu punto de partida en Webza. Es donde inicias nuevos proyectos, abres los existentes, compruebas tu saldo de créditos y accedes a las herramientas de tu cuenta como facturación, soporte y configuración.
 
-{/* TODO: Add a dashboard screenshot here (e.g. /images/webza-dashboard.png). Use a demo account so no personal name or email is visible. */}
-
 ## Inicia un nuevo proyecto
 
-El cuadro de texto se encuentra en el centro del panel de control, debajo del saludo **¿Qué sitio web puedo ayudarte a crear?**. Describe lo que quieres construir y selecciona **Empezar** para crear el proyecto y abrir su chat. Consulta [Inicio rápido](/es/introduction/getting-started) para una guía completa.
+El cuadro de texto está en el centro del panel, bajo un saludo con tu nombre. Describe lo que quieres crear y selecciona **Empezar** para crear el proyecto y abrir su chat. Consulta [Inicio rápido](/es/introduction/getting-started) para ver el recorrido completo.
+
+<Frame>
+  <img src="/images/docs/dashboard-home.webp" alt="El panel de Webza con el cuadro de texto y los proyectos recientes" />
+</Frame>
 
 ### El cuadro de texto
 
@@ -40,40 +42,52 @@ El panel emergente **Personalizar** contiene todos los selectores para tu punto 
 
 Las plantillas y los sistemas de diseño son independientes, por lo que puedes combinar cualquier sistema de diseño con cualquier plantilla. Para los temas de WordPress y Shopify, las opciones de Base de datos y GitHub no aplican.
 
-{/* TODO: Confirm which templates and design systems are installed on Webza (Substrate is the bundled default design system). */}
+### Sigue donde lo dejaste
 
-### Sugerencias de mensajes
+Debajo del cuadro de texto, **Sigue donde lo dejaste** muestra tus últimos proyectos. Selecciona **Abrir** para continuar uno o **Todos los proyectos** para verlos todos.
 
-Debajo del cuadro de texto, una fila de sugerencias como **Crear un sitio de portfolio**, **Diseñar una landing page** y **Crear una tienda online** pasa desplazándose. Selecciona una para llenar el cuadro de texto, luego edítala o empieza de inmediato.
+### Empieza con un ejemplo
+
+**Empieza con un ejemplo** muestra prompts listos para negocios habituales, como cafeterías, restaurantes, peluquerías, clínicas dentales, gimnasios y fotógrafos. Selecciona **Usar este prompt** para ponerlo en el cuadro, adapta los detalles a tu negocio y selecciona **Empezar**. Selecciona **Ver más ejemplos** para ver el resto.
 
 ## Barra superior
 
 La barra que cruza la parte superior del panel de control muestra:
 
-- **Alternar barra lateral**: Contrae o expande la barra lateral.
-- **Saldo de créditos**: Tus créditos restantes junto al total de tu plan, por ejemplo `20.000.000 / 20.000.000 credits`. Consulta [Créditos y uso](/es/credits-and-usage).
-- **Idioma**: Cambia el idioma de la interfaz de Webza. {/* TODO: List supported interface languages. */}
-- **Notificaciones**: Abre tus notificaciones dentro de la aplicación, como actualizaciones de estado de construcción cuando Webza termina de construir un proyecto. {/* TODO: Confirm other notification types (support replies, billing, product updates). */}
-- **Tema**: Cambia la interfaz de Webza entre modo claro y oscuro. {/* TODO: Confirm the monitor icon is the theme switch. */}
-- **Tu cuenta**: Tu nombre, correo electrónico y avatar. {/* TODO: Describe the menu that opens when you select the avatar (Profile, Log out, etc.). Profile is at https://webza.ai/profile. */}
+- **Botón de la barra lateral**: contrae o expande la barra lateral.
+- **Saldo de créditos**: tus créditos restantes. Selecciónalo para ver los créditos de tu plan, cuánto has usado y cuándo se renuevan. Consulta [Créditos y uso](/es/credits-and-usage).
+- **Idioma**: cambia el idioma de la interfaz de Webza. Webza está disponible en inglés, alemán, español, francés, italiano, portugués, turco, ruso, chino, coreano, árabe y japonés.
+- **Notificaciones**: abre tus notificaciones, como los avisos de estado cuando Webza termina de generar un proyecto.
+- **Tema**: cambia la interfaz de Webza entre modo claro, oscuro y del sistema.
+- **Reiniciar recorrido**: vuelve a ver el recorrido guiado del panel.
+- **Tu cuenta**: tu nombre y tu plan.
 
 ## Barra lateral y navegación
 
 La barra lateral de la izquierda te da acceso a todo lo que hay en tu cuenta.
 
-- **Crear**: Vuelve al cuadro de texto del panel de control para iniciar un nuevo proyecto.
+<Frame>
+  <img src="/images/docs/dashboard-sidebar.webp" alt="La barra lateral del panel con Mensajes, Dominios y otras secciones" />
+</Frame>
+
+- **Nuevo proyecto**: vuelve al cuadro de texto del panel para empezar un proyecto nuevo.
+- **Recientes**: tus proyectos abiertos más recientemente, a un clic.
 
 ### Proyectos
 
 La sección **Proyectos** se puede contraer con la flecha junto a su encabezado.
 
 - **Todos los proyectos**: Explora, marca como favoritos, duplica y elimina tus proyectos. Consulta [Gestionar proyectos](#gestionar-proyectos).
+- **Mensajes**: los mensajes que los visitantes envían desde los formularios de tus sitios. Consulta [Mensajes de formularios](/es/form-messages).
+- **Dominios**: tu dominio gratis y los dominios conectados a tus proyectos. Consulta [Dominio gratis](/es/free-domain).
 - **Gestor de archivos**: Sube archivos como imágenes y documentos, previsualiza imágenes y PDFs en línea, elimina archivos y comprueba tu uso de almacenamiento. Los límites de almacenamiento y tamaño de archivo dependen de tu plan y se aplican a toda tu cuenta, no a cada proyecto. Consulta [Gestor de archivos](/es/file-manager).
 - **Bases de datos**: Añade tus propias conexiones de Supabase. Dependiendo de lo que esté habilitado, puedes conectarte iniciando sesión en Supabase (**Conectar con Supabase**), pegando un token de acceso con alcance de proyecto, o manualmente con una cadena de conexión. Las aplicaciones que usan una conexión obtienen tablas relacionales de Postgres, autenticación, almacenamiento y seguridad a nivel de fila (RLS). Consulta [Supabase](/es/integrations/supabase).
 - **GitHub**: Conecta un repositorio de GitHub a un proyecto, ya sea creando un nuevo repositorio privado o adjuntando uno vacío que ya poseas. Con el envío automático activado, Webza envía tu código fuente generado al repositorio después de cada construcción. Puedes conectar, cambiar o desconectar un repositorio más tarde desde la configuración del proyecto. Consulta [GitHub](/es/integrations/github).
 - **Claves API**: Crea claves API personales para la API REST de Webza de solo lectura. Cada clave se muestra solo una vez cuando la creas, puede expirar después de 30, 90 o 365 días, y puedes tener hasta 10 claves. El acceso a la API está disponible en los planes Plus y Premium. Consulta [API personal](/es/integrations/personal-api).
 - **Documentación API**: Lista cada endpoint de la API con un probador interactivo y ejemplos para copiar y pegar en curl, JavaScript, PHP y Python. La API expone tu cuenta, créditos, suscripción, proyectos, notificaciones y facturas.
-- **Facturación**: Ve tu plan, créditos, uso e historial de transacciones, o cancela tu suscripción. Consulta [Facturas y facturación](/es/invoices-and-billing) y [Cambiar o cancelar tu suscripción](/es/change-or-cancel-your-subscription).
+- **Planes**: compara planes y cambia de plan o de periodo de facturación. Consulta [Planes de suscripción](/es/subscription-plans).
+- **Créditos y uso**: tu saldo de créditos, imágenes con IA, historial de uso y paquetes de créditos. Consulta [Créditos y uso](/es/credits-and-usage).
+- **Facturación**: tu suscripción, facturas y cancelación. Consulta [Facturas y facturación](/es/invoices-and-billing).
 - **Soporte**: Abre y sigue tus tickets de soporte. Consulta [Tickets de soporte](/es/help/support-tickets).
 - **Configuración**: Gestiona tu cuenta, configuración de IA y privacidad. Consulta [Configuración](/es/settings).
 
@@ -81,15 +95,13 @@ La sección **Proyectos** se puede contraer con la flecha junto a su encabezado.
   La API es de solo lectura: no puede crear proyectos, activar construcciones ni cambiar la facturación. Mantén tus claves API en secreto. Otorgan acceso a los datos de tu cuenta hasta que las revocas o expiran.
 </Warning>
 
-### Invitar amigos
+### Invita a amigos y cambia a anual
 
-Selecciona la tarjeta **Invitar amigos** en la parte inferior de la barra lateral para compartir Webza y ganar créditos por referidos.
-
-{/* TODO: Add referral program details: how the invite link works, how many credits you and the invited person get, when credits are granted, limits, and expiry. */}
+En la parte inferior de la barra lateral, la tarjeta **Invitar amigos** te permite compartir Webza y ganar créditos por referidos. Con un plan mensual, la tarjeta **Cambiar a anual** te pasa a la facturación anual, que te regala dos meses.
 
 ### Reiniciar recorrido
 
-La primera vez que abras el panel de control, un breve recorrido guiado puede señalar las partes de la interfaz que necesitas primero. Puedes seguirlo paso a paso o descartarlo. Selecciona **Reiniciar recorrido** en la parte inferior de la barra lateral para reproducirlo en cualquier momento. Dentro de un proyecto, el botón de flecha circular en la parte derecha de la barra de herramientas del editor (junto a **Reconstruir**) reproduce el recorrido del editor.
+La primera vez que abres el panel, un breve recorrido guiado puede mostrarte las partes de la interfaz que necesitas primero. Puedes seguirlo o cerrarlo. Selecciona **Reiniciar recorrido** en la barra superior para volver a verlo cuando quieras. Dentro de un proyecto, el botón de flecha circular a la derecha de la barra del editor (junto a **Regenerar**) repite el recorrido del editor.
 
 ## Gestionar proyectos
 
@@ -102,14 +114,14 @@ La primera vez que abras el panel de control, un breve recorrido guiado puede se
 Cada fila de proyecto también tiene un menú de acciones con **Duplicar**, que crea un nuevo proyecto llamado `<original> (Copy)`. Consulta [Buscar un proyecto](/es/find-a-project) para más detalles.
 
 <Warning>
-  Los proyectos en la Papelera se eliminan permanentemente después del período de retención, junto con sus archivos, vistas previas e instantáneas. La eliminación permanente no se puede deshacer. {/* TODO: Confirm Webza's trash retention period (script default is 90 days). */}
+  Los proyectos en la Papelera se eliminan permanentemente después del período de retención, junto con sus archivos, vistas previas e instantáneas. La eliminación permanente no se puede deshacer.
 </Warning>
 
 ## Obtener ayuda
 
-Selecciona **Soporte** en la barra lateral para ver tus tickets, luego selecciona **Nuevo ticket** para abrir uno. Añade un asunto, describe el problema y adjunta archivos como una captura de pantalla del error. Las respuestas llegan por correo electrónico y se organizan en el ticket.
+Selecciona el botón **?** en la esquina inferior derecha para abrir el [centro de ayuda](/es/help/help-center): busca en las guías, pregunta al asistente de Webza o mira las novedades. Para contactar con el equipo, selecciona **Soporte** en la barra lateral y luego **Nuevo ticket**. Añade un asunto, describe el problema y adjunta archivos, como una captura del error. Las respuestas llegan por correo y se añaden al ticket.
 
-Un ticket está **Abierto** mientras el equipo de soporte está trabajando en él, **Pendiente** cuando está esperando tu respuesta, y **Cerrado** cuando está terminado. Responder a un ticket cerrado lo reabre, por lo que nunca necesitas abrir uno duplicado. Todos los miembros pueden abrir tickets, y Plus y Premium incluyen soporte prioritario.
+Un ticket está **Abierto** mientras el equipo de soporte trabaja en él, **Esperando tu respuesta** cuando espera tu respuesta y **Cerrado** cuando está resuelto. Responder a un ticket cerrado lo vuelve a abrir, así que nunca necesitas abrir uno duplicado. Todos los planes pueden abrir tickets y Premium incluye soporte prioritario.
 
 <Tip>
   Solo tú y el equipo de Webza pueden leer tus tickets, por lo que son el lugar adecuado para detalles específicos de tu cuenta. Nunca pegues contraseñas ni claves API a menos que te las pidan explícitamente.

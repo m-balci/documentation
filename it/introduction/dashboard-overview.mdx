@@ -5,11 +5,13 @@ description: "Impara a navigare nella dashboard di Webza, avviare nuovi progetti
 
 La dashboard è il tuo punto di partenza in Webza. È qui che avvii nuovi progetti, apri quelli esistenti, controlli il tuo saldo crediti e accedi agli strumenti del tuo account come fatturazione, supporto e impostazioni.
 
-{/* TODO: Add a dashboard screenshot here (e.g. /images/webza-dashboard.png). Use a demo account so no personal name or email is visible. */}
-
 ## Avvia un nuovo progetto
 
-La casella del prompt si trova al centro della dashboard, sotto il saluto **Cosa posso aiutarti a costruire?**. Descrivi cosa vuoi costruire e seleziona **Inizia** per creare il progetto e aprire la sua chat. Vedi [Avvio rapido](/it/introduction/getting-started) per una guida completa.
+La casella del prompt si trova al centro della dashboard, sotto un saluto con il tuo nome. Descrivi cosa vuoi creare e seleziona **Inizia** per creare il progetto e aprirne la chat. Vedi [Guida rapida](/it/introduction/getting-started) per la procedura completa.
+
+<Frame>
+  <img src="/images/docs/dashboard-home.webp" alt="La dashboard di Webza con la casella del prompt e i progetti recenti" />
+</Frame>
 
 ### La casella del prompt
 
@@ -40,40 +42,52 @@ Il popover **Personalizza** contiene ogni selettore per il tuo punto di partenza
 
 I template e i design system sono indipendenti, quindi puoi abbinare qualsiasi design system a qualsiasi template. Per i temi WordPress e Shopify, le opzioni Database e GitHub non si applicano.
 
-{/* TODO: Confirm which templates and design systems are installed on Webza (Substrate is the bundled default design system). */}
+### Riprendi da dove avevi lasciato
 
-### Prompt suggeriti
+Sotto la casella del prompt, **Riprendi da dove avevi lasciato** mostra i tuoi ultimi progetti. Seleziona **Apri** per continuarne uno o **Tutti i progetti** per vederli tutti.
 
-Sotto la casella del prompt, una riga di suggerimenti come **Crea un sito portfolio**, **Crea una landing page** e **Crea un negozio online** scorre. Selezionane uno per riempire la casella del prompt, poi modificalo o avvia subito.
+### Parti da un esempio
+
+**Parti da un esempio** mostra prompt pronti per attività comuni, come caffè, ristoranti, parrucchieri, studi dentistici, palestre e fotografi. Seleziona **Usa questo prompt** per inserirlo nella casella, adatta i dettagli alla tua attività e seleziona **Inizia**. Seleziona **Mostra altri esempi** per vedere gli altri.
 
 ## Barra superiore
 
 La barra in cima alla dashboard mostra:
 
-- **Attiva/disattiva sidebar**: Comprime o espande la sidebar.
-- **Saldo crediti**: I tuoi crediti rimanenti accanto al totale del tuo piano, ad esempio `20.000.000 / 20.000.000 crediti`. Vedi [Crediti e utilizzo](/it/credits-and-usage).
-- **Lingua**: Cambia la lingua dell'interfaccia Webza. {/* TODO: List supported interface languages. */}
-- **Notifiche**: Apri le tue notifiche in-app, come gli aggiornamenti di stato della build quando Webza finisce di costruire un progetto. {/* TODO: Confirm other notification types (support replies, billing, product updates). */}
-- **Tema**: Passa l'interfaccia Webza dalla modalità chiara a quella scura. {/* TODO: Confirm the monitor icon is the theme switch. */}
-- **Il tuo account**: Il tuo nome, email e avatar. {/* TODO: Describe the menu that opens when you select the avatar (Profile, Log out, etc.). Profile is at https://webza.ai/profile. */}
+- **Pulsante della barra laterale**: comprimi o espandi la barra laterale.
+- **Saldo crediti**: i crediti rimasti. Selezionalo per vedere i crediti del piano, quanto hai usato e quando si rinnovano. Vedi [Crediti e utilizzo](/it/credits-and-usage).
+- **Lingua**: cambia la lingua dell'interfaccia di Webza. Webza è disponibile in inglese, tedesco, spagnolo, francese, italiano, portoghese, turco, russo, cinese, coreano, arabo e giapponese.
+- **Notifiche**: apri le notifiche, come gli aggiornamenti di stato quando Webza termina di generare un progetto.
+- **Tema**: passa l'interfaccia di Webza tra modalità chiara, scura e di sistema.
+- **Riavvia tour**: rivedi il tour guidato della dashboard.
+- **Il tuo account**: il tuo nome e il tuo piano.
 
 ## Sidebar e navigazione
 
 La sidebar a sinistra ti dà accesso a tutto nel tuo account.
 
-- **Crea**: Torna alla casella del prompt della dashboard per avviare un nuovo progetto.
+<Frame>
+  <img src="/images/docs/dashboard-sidebar.webp" alt="La barra laterale della dashboard con Messaggi, Domini e altre sezioni" />
+</Frame>
+
+- **Nuovo progetto**: torna alla casella del prompt della dashboard per iniziare un nuovo progetto.
+- **Recenti**: i progetti aperti più di recente, a portata di clic.
 
 ### Progetti
 
 La sezione **Progetti** può essere compressa con la freccia accanto alla sua intestazione.
 
 - **Tutti i progetti**: Sfoglia, aggiungi ai preferiti, duplica ed elimina i tuoi progetti. Vedi [Gestisci progetti](#gestisci-progetti).
+- **Messaggi**: i messaggi che i visitatori inviano tramite i moduli dei tuoi siti. Vedi [Messaggi dei moduli](/it/form-messages).
+- **Domini**: il tuo dominio gratuito e i domini collegati ai tuoi progetti. Vedi [Dominio gratuito](/it/free-domain).
 - **Gestione file**: Carica file come immagini e documenti, visualizza in anteprima immagini e PDF inline, elimina file e controlla il tuo utilizzo di archiviazione. I limiti di archiviazione e dimensione file dipendono dal tuo piano e si applicano all'intero account, non a ogni progetto. Vedi [File manager](/it/file-manager).
 - **Database**: Aggiungi le tue connessioni Supabase. A seconda di ciò che è abilitato, puoi connetterti accedendo a Supabase (**Connetti con Supabase**), incollando un token di accesso con ambito progetto, o manualmente con una stringa di connessione. Le app che usano una connessione ottengono tabelle Postgres relazionali, autenticazione, archiviazione e sicurezza a livello di riga (RLS). Vedi [Supabase](/it/integrations/supabase).
 - **GitHub**: Collega un repository GitHub a un progetto, creando un nuovo repository privato o allegandone uno vuoto che già possiedi. Con il **Push automatico** attivato, Webza invia il tuo codice sorgente generato al repository dopo ogni build. Puoi collegare, cambiare o scollegare un repository in seguito dalle impostazioni del progetto. Vedi [GitHub](/it/integrations/github).
 - **Chiavi API**: Crea chiavi API personali per la Webza REST API in sola lettura. Ogni chiave viene mostrata una sola volta quando la crei, può scadere dopo 30, 90 o 365 giorni, e puoi averne fino a 10. L'accesso API è disponibile sui piani Plus e Premium. Vedi [API personale](/it/integrations/personal-api).
 - **Documentazione API**: Elenca ogni endpoint API con un tester interattivo e esempi da copia e incolla in curl, JavaScript, PHP e Python. L'API espone il tuo account, crediti, abbonamento, progetti, notifiche e fatture.
-- **Fatturazione**: Visualizza il tuo piano, crediti, utilizzo e cronologia delle transazioni, o cancella il tuo abbonamento. Vedi [Fatture e fatturazione](/it/invoices-and-billing) e [Cambia o cancella il tuo abbonamento](/it/change-or-cancel-your-subscription).
+- **Piani**: confronta i piani e cambia piano o periodo di fatturazione. Vedi [Piani di abbonamento](/it/subscription-plans).
+- **Crediti e utilizzo**: saldo crediti, immagini IA, cronologia di utilizzo e pacchetti di crediti. Vedi [Crediti e utilizzo](/it/credits-and-usage).
+- **Fatturazione**: abbonamento, fatture e annullamento. Vedi [Fatture e fatturazione](/it/invoices-and-billing).
 - **Supporto**: Apri e segui i tuoi ticket di supporto. Vedi [Ticket di supporto](/it/help/support-tickets).
 - **Impostazioni**: Gestisci il tuo account, le impostazioni AI e la privacy. Vedi [Impostazioni](/it/settings).
 
@@ -81,15 +95,13 @@ La sezione **Progetti** può essere compressa con la freccia accanto alla sua in
   L'API è in sola lettura: non può creare progetti, avviare build o modificare la fatturazione. Tieni segrete le tue chiavi API. Concedono accesso ai dati del tuo account finché non le revochi o non scadono.
 </Warning>
 
-### Invita amici
+### Invita amici e passa all'annuale
 
-Seleziona la card **Invita amici** in fondo alla sidebar per condividere Webza e guadagnare crediti per i referral.
-
-{/* TODO: Add referral program details: how the invite link works, how many credits you and the invited person get, when credits are granted, limits, and expiry. */}
+In fondo alla barra laterale, la scheda **Invita amici** ti permette di condividere Webza e guadagnare crediti con gli inviti. Con un piano mensile, la scheda **Passa all'annuale** ti sposta alla fatturazione annuale, con due mesi gratis.
 
 ### Riproduci tour
 
-La prima volta che apri la dashboard, un breve tour guidato può indicarti le parti dell'interfaccia di cui hai bisogno per prima. Puoi seguirlo o chiuderlo. Seleziona **Riproduci tour** in fondo alla sidebar per riprodurlo in qualsiasi momento. All'interno di un progetto, il pulsante a freccia circolare a destra della barra degli strumenti dell'editor (accanto a **Ricostruisci**) riproduce il tour dell'editor.
+La prima volta che apri la dashboard, un breve tour guidato può mostrarti le parti dell'interfaccia che ti servono subito. Puoi seguirlo o chiuderlo. Seleziona **Riavvia tour** nella barra in alto per rivederlo quando vuoi. All'interno di un progetto, il pulsante con la freccia circolare a destra della barra dell'editor (accanto a **Rigenera**) riavvia il tour dell'editor.
 
 ## Gestisci progetti
 
@@ -102,14 +114,14 @@ La prima volta che apri la dashboard, un breve tour guidato può indicarti le pa
 Ogni riga di progetto ha anche un menu azioni con **Duplica**, che crea un nuovo progetto denominato `<original> (Copy)`. Vedi [Trova un progetto](/it/find-a-project) per i dettagli.
 
 <Warning>
-  I progetti nel Cestino vengono eliminati definitivamente dopo il periodo di conservazione, insieme ai loro file, preview e snapshot. L'eliminazione permanente non può essere annullata. {/* TODO: Confirm Webza's trash retention period (script default is 90 days). */}
+  I progetti nel Cestino vengono eliminati definitivamente dopo il periodo di conservazione, insieme ai loro file, preview e snapshot. L'eliminazione permanente non può essere annullata.
 </Warning>
 
 ## Ottieni aiuto
 
-Seleziona **Supporto** nella sidebar per vedere i tuoi ticket, poi seleziona **Nuovo ticket** per aprirne uno. Aggiungi un oggetto, descrivi il problema e allega file come uno screenshot dell'errore. Le risposte arrivano via email e sono raggruppate nel ticket.
+Seleziona il pulsante **?** in basso a destra per aprire il [centro assistenza](/it/help/help-center): cerca nelle guide, chiedi all'assistente Webza o scopri le novità. Per contattare il team, seleziona **Supporto** nella barra laterale e poi **Nuovo ticket**. Aggiungi un oggetto, descrivi il problema e allega file come uno screenshot dell'errore. Le risposte arrivano via email e compaiono nel ticket.
 
-Un ticket è **Aperto** mentre il team di supporto ci sta lavorando, **In attesa** quando è in attesa di te, e **Chiuso** quando è risolto. Rispondere a un ticket chiuso lo riapre, quindi non devi mai aprirne uno duplicato. Tutti i membri possono aprire ticket, e Plus e Premium includono supporto prioritario.
+Un ticket è **Aperto** mentre il team di supporto ci lavora, **In attesa di te** quando aspetta la tua risposta e **Chiuso** quando è risolto. Rispondere a un ticket chiuso lo riapre, quindi non serve mai aprirne un duplicato. Tutti i piani possono aprire ticket e Premium include il supporto prioritario.
 
 <Tip>
   Solo tu e il team Webza potete leggere i tuoi ticket, quindi sono il posto giusto per i dettagli specifici dell'account. Non incollare mai password o chiavi API a meno che non te le chiedano esplicitamente.

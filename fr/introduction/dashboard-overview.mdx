@@ -5,11 +5,13 @@ description: "Apprenez à naviguer dans le tableau de bord Webza, à démarrer d
 
 Le tableau de bord est votre point de départ dans Webza. C'est l'endroit où vous démarrez de nouveaux projets, ouvrez des projets existants, vérifiez votre solde de crédits et accédez à vos outils de compte tels que la facturation, l'assistance et les paramètres.
 
-{/* TODO : Ajouter une capture d'écran du tableau de bord ici (par exemple /images/webza-dashboard.png). Utiliser un compte de démonstration pour qu'aucun nom ni e-mail personnel ne soit visible. */}
-
 ## Démarrer un nouveau projet
 
-La zone de saisie se trouve au centre du tableau de bord, sous le message de bienvenue **Que puis-je vous aider à construire ?**. Décrivez ce que vous voulez construire et sélectionnez **Démarrer** pour créer le projet et ouvrir sa discussion. Consultez [Démarrage rapide](/fr/introduction/getting-started) pour un guide complet pas à pas.
+La zone de saisie se trouve au centre du tableau de bord, sous un message d'accueil à votre nom. Décrivez ce que vous voulez créer et sélectionnez **Démarrer** pour créer le projet et ouvrir son chat. Voir [Démarrage rapide](/fr/introduction/getting-started) pour un guide complet.
+
+<Frame>
+  <img src="/images/docs/dashboard-home.webp" alt="Le tableau de bord Webza avec la zone de saisie et les projets récents" />
+</Frame>
 
 ### La zone de saisie
 
@@ -40,40 +42,52 @@ La fenêtre contextuelle **Personnaliser** contient tous les sélecteurs pour vo
 
 Les modèles et les systèmes de design sont indépendants, vous pouvez donc associer n'importe quel système de design avec n'importe quel modèle. Pour les thèmes WordPress et Shopify, les options Base de données et GitHub ne s'appliquent pas.
 
-{/* TODO : Confirmer quels modèles et systèmes de design sont installés sur Webza (Substrate est le système de design par défaut inclus). */}
+### Reprendre là où vous en étiez
 
-### Suggestions d'invites
+Sous la zone de saisie, **Reprendre là où vous en étiez** affiche vos derniers projets. Sélectionnez **Ouvrir** pour en reprendre un, ou **Tous les projets** pour les voir tous.
 
-Sous la zone de saisie, une rangée de suggestions telles que **Créer un site portfolio**, **Concevoir une page de destination** et **Créer une boutique en ligne** défile. Sélectionnez-en une pour remplir la zone de saisie, puis modifiez-la ou démarrez immédiatement.
+### Partir d'un exemple
+
+**Partir d'un exemple** propose des prompts prêts à l'emploi pour des activités courantes : cafés, restaurants, salons de coiffure, cabinets dentaires, salles de sport et photographes. Sélectionnez **Utiliser ce prompt** pour l'insérer, adaptez les détails à votre activité et sélectionnez **Démarrer**. Sélectionnez **Voir plus d'exemples** pour voir le reste.
 
 ## Barre supérieure
 
 La barre en haut du tableau de bord affiche :
 
-- **Basculeur de barre latérale** : Réduire ou développer la barre latérale.
-- **Solde de crédits** : Vos crédits restants à côté du total de votre plan, par exemple `20.000.000 / 20.000.000 crédits`. Consultez [Crédits et utilisation](/fr/credits-and-usage).
-- **Langue** : Changez la langue de l'interface Webza. {/* TODO : Lister les langues d'interface prises en charge. */}
-- **Notifications** : Ouvrez vos notifications dans l'application, telles que les mises à jour de statut de construction lorsque Webza termine de construire un projet. {/* TODO : Confirmer les autres types de notifications (réponses d'assistance, facturation, mises à jour produit). */}
-- **Thème** : Basculez l'interface Webza entre le mode clair et le mode sombre. {/* TODO : Confirmer que l'icône de moniteur est le commutateur de thème. */}
-- **Votre compte** : Votre nom, e-mail et avatar. {/* TODO : Décrire le menu qui s'ouvre lorsque vous sélectionnez l'avatar (Profile, Log out, etc.). Profile se trouve à https://webza.ai/profile. */}
+- **Bouton de la barre latérale** : réduire ou développer la barre latérale.
+- **Solde de crédits** : vos crédits restants. Sélectionnez-le pour voir les crédits de votre offre, votre consommation et la date de renouvellement. Voir [Crédits et utilisation](/fr/credits-and-usage).
+- **Langue** : changez la langue de l'interface Webza. Webza est disponible en anglais, allemand, espagnol, français, italien, portugais, turc, russe, chinois, coréen, arabe et japonais.
+- **Notifications** : ouvrez vos notifications, comme les mises à jour d'état lorsque Webza termine la génération d'un projet.
+- **Thème** : passez l'interface Webza en mode clair, sombre ou système.
+- **Relancer la visite** : revoir la visite guidée du tableau de bord.
+- **Votre compte** : votre nom et votre offre.
 
 ## Barre latérale et navigation
 
 La barre latérale à gauche vous donne accès à tout dans votre compte.
 
-- **Créer** : Retournez à la zone de saisie du tableau de bord pour démarrer un nouveau projet.
+<Frame>
+  <img src="/images/docs/dashboard-sidebar.webp" alt="La barre latérale du tableau de bord avec Messages, Domaines et d'autres sections" />
+</Frame>
+
+- **Nouveau projet** : revenir à la zone de saisie du tableau de bord pour démarrer un nouveau projet.
+- **Récents** : vos projets ouverts récemment, à portée de clic.
 
 ### Projets
 
 La section **Projets** peut être réduite avec la flèche à côté de son titre.
 
 - **Tous les projets** : Parcourez, mettez en favori, dupliquez et supprimez vos projets. Consultez [Gérer les projets](#gérer-les-projets).
+- **Messages** : les messages envoyés par les visiteurs via les formulaires de vos sites. Voir [Messages des formulaires](/fr/form-messages).
+- **Domaines** : votre domaine gratuit et les domaines connectés à vos projets. Voir [Domaine gratuit](/fr/free-domain).
 - **Gestionnaire de fichiers** : Téléchargez des fichiers tels que des images et des documents, prévisualisez des images et des PDF en ligne, supprimez des fichiers et vérifiez votre utilisation de stockage. Les limites de stockage et de taille de fichier dépendent de votre plan et s'appliquent à l'ensemble de votre compte, pas à chaque projet. Consultez [Gestionnaire de fichiers](/fr/file-manager).
 - **Bases de données** : Ajoutez vos propres connexions Supabase. Selon ce qui est activé, vous pouvez vous connecter en vous connectant à Supabase (**Se connecter avec Supabase**), en collant un jeton d'accès à l'échelle du projet, ou manuellement avec une chaîne de connexion. Les applications qui utilisent une connexion obtiennent des tables Postgres relationnelles, l'authentification, le stockage et la sécurité au niveau des lignes (RLS). Consultez [Supabase](/fr/integrations/supabase).
 - **GitHub** : Connectez un dépôt GitHub à un projet, soit en créant un nouveau dépôt privé, soit en attachant un dépôt vide que vous possédez déjà. Avec la poussée automatique activée, Webza pousse votre code source généré vers le dépôt après chaque construction. Vous pouvez connecter, changer ou déconnecter un dépôt ultérieurement depuis les paramètres du projet. Consultez [GitHub](/fr/integrations/github).
 - **Clés API** : Créez des clés API personnelles pour l'API REST Webza en lecture seule. Chaque clé n'est affichée qu'une seule fois lors de sa création, peut expirer après 30, 90 ou 365 jours, et vous pouvez en avoir jusqu'à 10. L'accès API est disponible sur les plans Plus et Premium. Consultez [API personnelle](/fr/integrations/personal-api).
 - **Documentation de l'API** : Liste chaque point de terminaison API avec un testeur interactif et des exemples copier-coller en curl, JavaScript, PHP et Python. L'API expose votre compte, vos crédits, votre abonnement, vos projets, vos notifications et vos factures.
-- **Facturation** : Consultez votre plan, vos crédits, votre utilisation et votre historique de transactions, ou annulez votre abonnement. Consultez [Factures et facturation](/fr/invoices-and-billing) et [Modifier ou annuler votre abonnement](/fr/change-or-cancel-your-subscription).
+- **Offres** : comparez les offres et changez d'offre ou de période de facturation. Voir [Offres d'abonnement](/fr/subscription-plans).
+- **Crédits et utilisation** : votre solde de crédits, vos images IA, l'historique d'utilisation et les packs de crédits. Voir [Crédits et utilisation](/fr/credits-and-usage).
+- **Facturation** : votre abonnement, vos factures et la résiliation. Voir [Factures et facturation](/fr/invoices-and-billing).
 - **Assistance** : Ouvrez et suivez vos tickets d'assistance. Consultez [Tickets d'assistance](/fr/help/support-tickets).
 - **Paramètres** : Gérer votre compte, vos paramètres IA et votre confidentialité. Consultez [Paramètres](/fr/settings).
 
@@ -81,15 +95,13 @@ La section **Projets** peut être réduite avec la flèche à côté de son titr
   L'API est en lecture seule : elle ne peut pas créer de projets, déclencher des constructions ou modifier la facturation. Gardez vos clés API secrètes. Elles donnent accès aux données de votre compte jusqu'à ce que vous les révoquiez ou qu'elles expirent.
 </Warning>
 
-### Inviter des amis
+### Inviter des amis et passer à l'annuel
 
-Sélectionnez la carte **Inviter des amis** en bas de la barre latérale pour partager Webza et gagner des crédits pour les parrainages.
-
-{/* TODO : Ajouter les détails du programme de parrainage : comment fonctionne le lien d'invitation, combien de crédits vous et la personne invitée recevez, quand les crédits sont accordés, les limites et l'expiration. */}
+En bas de la barre latérale, la carte **Inviter des amis** vous permet de partager Webza et de gagner des crédits grâce au parrainage. Avec une offre mensuelle, la carte **Passer à l'annuel** vous fait passer à la facturation annuelle, avec deux mois offerts.
 
 ### Rejouer la visite
 
-La première fois que vous ouvrez le tableau de bord, une courte visite guidée peut vous montrer les parties de l'interface dont vous avez besoin en premier. Vous pouvez la suivre étape par étape ou la fermer. Sélectionnez **Rejouer la visite** en bas de la barre latérale pour la rejouer à tout moment. À l'intérieur d'un projet, le bouton flèche circulaire à droite de la barre d'outils de l'éditeur (à côté de **Reconstruire**) rejoue la visite de l'éditeur.
+La première fois que vous ouvrez le tableau de bord, une courte visite guidée peut vous montrer les éléments essentiels. Vous pouvez la suivre ou la fermer. Sélectionnez **Relancer la visite** dans la barre supérieure pour la revoir à tout moment. Dans un projet, le bouton en forme de flèche circulaire à droite de la barre d'outils de l'éditeur (à côté de **Régénérer**) relance la visite de l'éditeur.
 
 ## Gérer les projets
 
@@ -102,14 +114,14 @@ La première fois que vous ouvrez le tableau de bord, une courte visite guidée 
 Chaque ligne de projet possède également un menu d'actions avec **Dupliquer**, qui crée un nouveau projet nommé `<original> (Copie)`. Consultez [Trouver un projet](/fr/find-a-project) pour plus de détails.
 
 <Warning>
-  Les projets dans la Corbeille sont définitivement supprimés après la période de conservation, avec leurs fichiers, aperçus et instantanés. La suppression définitive ne peut pas être annulée. {/* TODO : Confirmer la période de conservation de la corbeille de Webza (la valeur par défaut du script est de 90 jours). */}
+  Les projets dans la Corbeille sont définitivement supprimés après la période de conservation, avec leurs fichiers, aperçus et instantanés. La suppression définitive ne peut pas être annulée.
 </Warning>
 
 ## Obtenir de l'aide
 
-Sélectionnez **Assistance** dans la barre latérale pour voir vos tickets, puis sélectionnez **Nouveau ticket** pour en ouvrir un. Ajoutez un sujet, décrivez le problème et joignez des fichiers tels qu'une capture d'écran de l'erreur. Les réponses arrivent par e-mail et sont enfilées dans le ticket.
+Sélectionnez le bouton **?** en bas à droite pour ouvrir le [centre d'aide](/fr/help/help-center) : cherchez dans les guides, interrogez l'assistant Webza ou découvrez les nouveautés. Pour contacter l'équipe, sélectionnez **Support** dans la barre latérale, puis **Nouveau ticket**. Ajoutez un objet, décrivez le problème et joignez des fichiers comme une capture de l'erreur. Les réponses arrivent par e-mail et s'affichent dans le ticket.
 
-Un ticket est **Ouvert** tant que l'équipe d'assistance y travaille, **En attente** lorsqu'il attend une réponse de votre part, et **Fermé** lorsqu'il est terminé. Répondre à un ticket fermé le rouvre, vous n'avez donc jamais besoin d'en ouvrir un doublon. Tous les membres peuvent ouvrir des tickets, et les plans Plus et Premium incluent une assistance prioritaire.
+Un ticket est **Ouvert** pendant que l'équipe support s'en occupe, **En attente de votre réponse** lorsqu'il attend votre retour, et **Fermé** une fois traité. Répondre à un ticket fermé le rouvre : inutile d'en créer un nouveau. Toutes les offres permettent d'ouvrir des tickets, et Premium inclut le support prioritaire.
 
 <Tip>
   Seuls vous et l'équipe Webza pouvez lire vos tickets, ils sont donc l'endroit idéal pour les détails spécifiques à votre compte. Ne collez jamais de mots de passe ou de clés API à moins qu'on ne vous les demande explicitement.
